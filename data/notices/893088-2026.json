@@ -66,5 +66,14 @@
    "label": "Award criterion",
    "text": "Tarjouspyynnön mukaisin ehdoin; Referenssit max 130p Projektisuunnitelma max 60p Suurimman yhteenlasketun laatupistemäärän tarjoukselleen saanut tarjoaja saa vertailussa enimmäispisteet 60. Muiden tarjoajien pistemäärä muodostuu suorassa suhteessa parhaimpaan (tarjottu arvo / suurin annettu arvo x 60). [weight 60]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-26",
+   "reserved": false
+  }
  ]
 }

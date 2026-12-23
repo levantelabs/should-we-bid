@@ -74,5 +74,14 @@
    "label": "Award criterion",
    "text": "Dodatne kompetencije tehničkih stručnjaka (K2) [weight 40]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": 700000.0,
+   "currency": "EUR",
+   "deadline": "2027-01-13",
+   "reserved": false
+  }
  ]
 }

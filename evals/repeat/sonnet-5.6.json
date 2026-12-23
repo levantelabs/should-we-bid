@@ -1,0 +1,119 @@
+{
+"894216-2026": {
+ "summary": "Out-of-warranty maintenance and repair of the servers, firewalls, storage, computers and printers of Bulgaria's Public Procurement Agency.",
+ "work": {"status":"not_met","requirement":"Out-of-warranty maintenance of IT hardware, including spare parts for some devices.","reason":"This is hardware and network equipment support, not software work the company does.","quote":"Предмет на обществената поръчка са Услуги по извънгаранционно поддържане на технически устройства, осигуряващи функционирането на информационните и комуникационните системи в ИТ инфраструктура на Агенцията по обществени поръчки (АОП)"},
+ "turnover": {"status":"not_stated","requirement":"No minimum turnover is set.","reason":"The notice gives no level.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_stated","requirement":"No past contracts are required of the company.","reason":"The notice sets no company reference requirement.","quote":""},
+ "certificates": {"status":"not_stated","requirement":"No quality or security certificate is required of the company.","reason":"The notice sets none; manufacturer authorisations are listed under other.","quote":""},
+ "people": {"status":"not_met","requirement":"A project manager with 10 years in IT, at least 4 IBM-certified, 4 Cisco-certified and 2 Dell EMC-certified specialists, and a certified security specialist.","reason":"The team has no IBM, Cisco, Dell EMC or ISC2 certified staff.","quote":"Минимум 4 специалисти, които да извършват извънгаранционна поддръжка на описаните IBM устройства в Техническата спецификация на Възложителя, като всеки от тях притежава минимум следната професионална компетентност: а) IBM сертификация (или еквивалент)"},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": [
+  {"condition":"The bidder must be authorised by Cisco, Dell EMC, IBM and HPE to service their critical devices.","quote":"Участникът следва да е надлежно оторизиран от производителя Cisco (или негово официално представителство в Р. България)"},
+  {"condition":"The bidder must have at least one service base able to meet the response and repair times.","quote":"Участниците следва да разполагат с минимум 1 (една) или повече сервизни бази, които да покрият изискванията за качеството на обслужването."}
+ ]
+},
+"874553-2026": {
+ "summary": "Three years of integrator support for the Hungarian National Bank's Vanilla Kubernetes environments and the Ubuntu systems running them.",
+ "work": {"status":"not_met","requirement":"Infrastructure system administration support for Kubernetes and Ubuntu environments.","reason":"This is infrastructure operations, a different trade from web application development and support.","quote":"meglévő Vanilla Kubernetes alapú környezetek (DLT Lakásbiztosítási Rendszer alkalmazás"},
+ "turnover": {"status":"not_stated","requirement":"No minimum turnover is set.","reason":"The notice gives no level.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_met","requirement":"In the last 3 years, at least 12 months of Vanilla Kubernetes support in a banking or regulated financial environment.","reason":"None of the company's references involves Kubernetes or a financial institution.","quote":"amelyben banki környezetben vagy szabályozott pénzügyi intézményi környezetben legalább 12 hónapon keresztül Vanilla Kubernetes környezet támogatási szolgáltatást végzett"},
+ "certificates": {"status":"not_stated","requirement":"No company certificate is required.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_met","requirement":"At least one engineer with Ubuntu Server knowledge and Golden Kubestronaut, CKA plus CKS, or CKA plus 2 years of production Kubernetes operation.","reason":"The team has no Kubernetes certification.","quote":"o CKA (Certified Kubernetes Administrator) + CKS (Certified Kubernetes Security Specialist) kombináció, vagy o CKA + igazolt, legalább 2 éves éles Vanilla Kubernetes üzemeltetési gyakorlattal"},
+ "insurance": {"status":"met","requirement":"Full liability insurance, including third-party damage, of at least HUF 35 million per year and per claim by contract signature.","reason":"The company's EUR 1,000,000 liability cover exceeds this level.","quote":"teljes körű felelősségbiztosítással kell rendelkeznie a szerződés teljes időtartamára vonatkozóan, éves szinten és káreseményenként legalább 35.000.000,- Ft","amount":35000000,"currency":"HUF","basis":"not_applicable","years":null},
+ "other": []
+},
+"870113-2026": {
+ "summary": "Build and run a GIS-based information system publishing Slovakia's spatial planning documents, with data migration, support and further development.",
+ "work": {"status":"met","requirement":"Create, deliver and implement a data and publication information system with map, register and presentation modules, then support it.","reason":"It is a custom public-sector web system with data publishing, which the company builds, although it is GIS-heavy.","quote":"Predmetom zákazky je vytvorenie, dodanie a implementácia Informačného systému sprístupňovania územnoplánovacej dokumentácie a podkladov (IS SUDaP)"},
+ "turnover": {"status":"met","requirement":"Total turnover of at least EUR 4,000,000 summed over the last three financial years.","reason":"The company's 2023 to 2025 turnover totals EUR 5,400,000.","quote":"celkový obrat uchádzača za posledné tri hospodárske roky (resp. za roky, za ktoré je dostupný) v súhrnnej výške najmenej 4 000 000 EUR","amount":4000000,"currency":"EUR","basis":"sum_of_years","years":3},
+ "references": {"status":"not_met","requirement":"GIS services worth at least EUR 4,000,000 in three years, including contracts of at least EUR 450,000, 750,000, 2,500,000 and 500,000.","reason":"The company has no GIS references and its references are far smaller.","quote":"(implementácia informačného systému GIS alebo služby prevádzky alebo rozvoja informačného systému GIS) v rozhodnom období na základe jednej alebo viacerých zmlúv v súhrnnej hodnote najmenej 4 000 000 EUR bez DPH"},
+ "certificates": {"status":"met","requirement":"ISO 9001 covering software development or IT services and ISO/IEC 27001 covering development or operation of information systems.","reason":"The company holds both ISO 9001 and ISO/IEC 27001.","quote":"certifikátom systému manažérstva kvality podľa normy STN EN ISO 9001 alebo rovnocennej normy"},
+ "people": {"status":"not_met","requirement":"Nine named key experts, including GIS specialists and an application security expert, each with five years' experience and certificates.","reason":"The team has no GIS or security specialists to fill these separate roles.","quote":"údajmi o odbornej praxi a odbornej kvalifikácii deviatich kľúčových expertov, a to na pozíciách 1 projektový manažér, 2 GIS senior programátor, 3 GIS analytik, 4 GIS databázový špecialista"},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": [
+  {"condition":"The average current liquidity ratio over the last three financial years must be at least 1.0, which the profile does not show.","quote":"aritmetický priemer hodnôt ukazovateľa likvidity 3. stupňa (bežná likvidita) za posledné tri hospodárske roky (resp. za roky, za ktoré je ukazovateľ dostupný) najmenej 1,0"}
+ ]
+},
+"878868-2026": {
+ "summary": "A new nutrition and catering system for Region of Southern Denmark's hospital kitchens, with integrations, operation, maintenance and support.",
+ "work": {"status":"not_met","requirement":"Supply, implement and run a hospital nutrition and catering system replacing the existing one.","reason":"It is a hospital system, which the company does not do.","quote":"Udbuddet vedrører indkøb af et nyt EFS til Ordregiver"},
+ "turnover": {"status":"not_stated","requirement":"No minimum turnover is set.","reason":"The notice gives no level.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_met","requirement":"At least one reference from the last 3 years delivering, implementing and running a nutrition and catering system for production kitchens.","reason":"None of the company's references is a catering or nutrition system.","quote":"Det er et minimumskrav, at Tilbudsgiver har relevant erfaring i form af mindst 1 sammenlignelig reference inden for de seneste 3 år"},
+ "certificates": {"status":"not_stated","requirement":"No certificate is required.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are required.","reason":"The notice sets none.","quote":""},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"879015-2026": {
+ "summary": "A software solution for managing patient portering, cleaning and beds at CHR Verviers hospital over eight years.",
+ "work": {"status":"not_met","requirement":"A software solution for hospital portering, cleaning and bed management.","reason":"It is a hospital system, which the company does not do.","quote":"Solution logicielle dédiée à la gestion du brancardage, de l’entretien et des lits"},
+ "turnover": {"status":"check","requirement":"Each of the last three years' turnover must be at least 150% of the annual amount of the bid excluding VAT.","reason":"The level depends on the company's own bid price, which the notice does not give.","quote":"Chaque chiffre d’affaires annuel général du soumissionnaire au cours des trois dernières années ne pourra être inférieur au 150% du montant total annuel de l’offre du soumissionnaire HTVA","amount":null,"currency":null,"basis":"each_year","years":3},
+ "references": {"status":"not_met","requirement":"At least three similar hospital references from the last three years, one covering all three modules at a hospital with 400 or more beds.","reason":"The company has no portering or bed management references.","quote":"Le soumissionnaire doit démontrer au minimum trois références similaires, réalisées pour des institutions hospitalières"},
+ "certificates": {"status":"not_stated","requirement":"No certificate is required.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are required.","reason":"The notice sets none.","quote":""},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"895301-2026": {
+ "summary": "A new bilingual responsive website with a content management system, data exchange services and warranty support for Croatia's medicines agency.",
+ "work": {"status":"met","requirement":"Build a new web solution and CMS with data services, plus maintenance during the warranty period.","reason":"Websites, content management systems and their support are core work for the company.","quote":"Predmet nabave je izrada novog, modernog, responzivnog i dvojezičnog (hrvatskog i engleskog) web rješenja"},
+ "turnover": {"status":"not_stated","requirement":"Suitability conditions are only in the procurement documents.","reason":"The notice gives no turnover level.","quote":"Detalji opisani u dokumentaciji o nabavi","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_stated","requirement":"Technical ability conditions are only in the procurement documents.","reason":"The notice gives no reference level.","quote":"Detalji opisani u dokumentaciji o nabavi"},
+ "certificates": {"status":"not_stated","requirement":"No certificate is required in the notice.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"Expert experience is scored in the award, with no minimum stated in the notice.","reason":"A scoring preference is not a requirement.","quote":"iskustvo stručnjaka"},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"893088-2026": {
+ "summary": "A project management consultant to lead preparation, design and delivery of the City of Turku's new central production kitchen.",
+ "work": {"status":"not_met","requirement":"Construction project management consultancy for a central kitchen.","reason":"Construction project consultancy is a different trade from software.","quote":"Kilpailutuksen kautta haetun projektinjohtokonsultin tehtävänä on johtaa uuden keskitetyn valmistuskeittiö -hankkeen valmistelua, suunnittelua ja toteutusta"},
+ "turnover": {"status":"not_stated","requirement":"No minimum turnover is set; a credit rating is required instead.","reason":"The notice gives no turnover level.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_stated","requirement":"Minimum reference requirements are given on a form attached to the tender documents.","reason":"The notice points elsewhere for the level.","quote":"Lomakkeella on esitetty referenssien vähimmäisvaatimukset ja laatupisteytys."},
+ "certificates": {"status":"not_stated","requirement":"Environmental management requirements are described only in the tender documents.","reason":"The notice points elsewhere.","quote":"Tarkemmat vaatimukset on kuvattu tarjouspyynnössä kohdassa Muut soveltuvuusvaatimukset / Ympäristövaatimukset."},
+ "people": {"status":"not_met","requirement":"A project director and project manager meeting SKOL competence grades and holding the RAP qualification, plus an assistant at SKOL 4.","reason":"The team has no SKOL grading or RAP qualification.","quote":"Projektijohtajalla tulee olla RAP-pätevyys."},
+ "insurance": {"status":"met","requirement":"Professional liability insurance of at least EUR 300,000.","reason":"The company's EUR 1,000,000 liability cover exceeds this.","quote":"Tarjoajan ottaman ammatinharjoittajan vastuuvakuutuksen vakuutussumma on seuraava: Vakuutussumma: Min: 300000,00 Valuutta: euroa","amount":300000,"currency":"EUR","basis":"not_applicable","years":null},
+ "other": [
+  {"condition":"The bidder needs a credit rating of at least satisfactory (A) or an equivalent financial standing, which the profile does not show.","quote":"luottokelpoisuusluokitus tulee olla vähintään tyydyttävä (A) tai vastaava"}
+ ]
+},
+"890840-2026": {
+ "summary": "Development of a single platform that collects, processes and provides hydrological and weather data for water management in North Rhine-Westphalia.",
+ "work": {"status":"met","requirement":"Develop a unified data platform for hydrological and hydrometeorological data.","reason":"It is custom public-sector software for data and reporting, which the company does.","quote":"die Entwicklung einer einheitlichen Plattform (Datendrehscheibe), über welche hydrologische und hydrometeorologische Daten verschiedener Akteure effizient und standardisiert zusammengeführt, verarbeitet und bereitgestellt werden können"},
+ "turnover": {"status":"not_stated","requirement":"A company questionnaire must be completed, with no level stated.","reason":"The notice gives no turnover level.","quote":"Vollständig ausgefüllter und unterschriebener Firmenfragenkatalog","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"check","requirement":"A reference for services comparable in kind and scope from the last three years.","reason":"The company has data and web references, but whether they are comparable in scope to a 30-month data platform is open.","quote":"Referenz über nach Art und Umfang vergleichbaren Leistungen der letzten drei Jahre"},
+ "certificates": {"status":"not_stated","requirement":"No certificate is required in the notice.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are required in the notice.","reason":"The notice sets none.","quote":""},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required in the notice.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"894724-2026": {
+ "summary": "A managed Splunk platform service storing and analysing security and privacy logs for Belgium's self-employed social insurance institute.",
+ "work": {"status":"not_met","requirement":"Provide and maintain a managed Splunk platform with log integration and dashboards.","reason":"This is support for another vendor's product, Splunk, which the company does not do.","quote":"L’INASTI utilise une plateforme Splunk gérée, fournie sous forme de service."},
+ "turnover": {"status":"met","requirement":"Annual turnover of at least EUR 250,000 in one of the last three financial years.","reason":"The company's turnover was at least EUR 1,500,000 in each of those years.","quote":"Un chiffre d’affaires annuel d’au moins 250 000 EUR au cours de l’un des trois derniers exercices comptables.","amount":250000,"currency":"EUR","basis":"best_year","years":3},
+ "references": {"status":"not_met","requirement":"At least two Splunk managed services in the last three years, each worth at least EUR 50,000 a year excluding VAT.","reason":"The company has no Splunk references.","quote":"Au moins deux prestations de services managés basés sur Splunk (hébergement, gestion et surveillance de la plateforme) réalisées au cours des trois dernières années"},
+ "certificates": {"status":"check","requirement":"ISO/IEC 27001 or equivalent covering the offered service and its hosting.","reason":"The company holds ISO/IEC 27001, but the profile does not say its scope covers this service and hosting.","quote":"Certificat ISO/IEC 27001, ou équivalent, couvrant le service proposé ainsi que son hébergement."},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are required.","reason":"The notice sets none.","quote":""},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is required.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"899409-2026": {
+ "summary": "A cloud-based service for securely forwarding medical referrals between Region Stockholm's internal units and external care providers.",
+ "work": {"status":"check","requirement":"A SaaS system for forwarding imaging and function-test referrals, integrated with the buyer's and care providers' IT.","reason":"The buyer wants a ready service the company would first have to build, and it borders on the hospital systems it does not do.","quote":"bjuder in till anbudsgivning för ett molnbaserat system för att tillgodose behovet av en lösning för en informationssäker och stabil vidareförmedling av remisser mellan interna enheter och externa vårdgivare"},
+ "turnover": {"status":"not_stated","requirement":"No minimum turnover is stated.","reason":"The notice gives no level.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_stated","requirement":"No references are stated.","reason":"The notice sets none.","quote":""},
+ "certificates": {"status":"not_stated","requirement":"No certificate is stated.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are stated.","reason":"The notice sets none.","quote":""},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is stated.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+},
+"893988-2026": {
+ "summary": "Development of online administrative procedures on the sistra2 platform and their connection to the Balearic government's case management systems.",
+ "work": {"status":"met","requirement":"Develop online procedures on sistra2 and, where needed, implement them on case management systems.","reason":"This is custom web application work for a public body.","quote":"Servicio para el desarrollo de trámites telemáticos sobre la plataforma sistra2"},
+ "turnover": {"status":"not_stated","requirement":"Annual turnover is a criterion, with no level stated.","reason":"The notice gives no level.","quote":"Cifra anual de negocio","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "references": {"status":"not_stated","requirement":"Past work is a criterion, with no level stated.","reason":"The notice gives no level.","quote":"Trabajos realizados"},
+ "certificates": {"status":"not_stated","requirement":"No certificate is stated.","reason":"The notice sets none.","quote":""},
+ "people": {"status":"not_stated","requirement":"No staff qualifications are required; extra experience only scores points.","reason":"A scoring preference is not a requirement.","quote":"Experiencia adicional."},
+ "insurance": {"status":"not_stated","requirement":"No liability insurance is stated.","reason":"The notice does not mention it.","quote":"","amount":null,"currency":null,"basis":"not_applicable","years":null},
+ "other": []
+}
+}

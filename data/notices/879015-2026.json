@@ -58,5 +58,14 @@
    "label": "Award criterion",
    "text": "Qualité de la solution [weight 50]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-22",
+   "reserved": false
+  }
  ]
 }

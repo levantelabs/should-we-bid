@@ -7,7 +7,7 @@ import json
 import os
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 
 from .notice import Notice
 
@@ -95,10 +95,13 @@ def read(notice: Notice, company: dict, client=None) -> Reading:
     if client is None:
         import anthropic
         client = anthropic.Anthropic()
-    reply = client.messages.parse(
-        model=MODEL, max_tokens=16000, system=READ, output_format=Reading, output_config={"effort": "medium"},
-        messages=[{"role": "user", "content": prompt(notice, company)}],
-    )
+    try:
+        reply = client.messages.parse(
+            model=MODEL, max_tokens=16000, system=READ, output_format=Reading, output_config={"effort": "medium"},
+            messages=[{"role": "user", "content": prompt(notice, company)}],
+        )
+    except ValidationError as error:  # a reply that was cut short is not a complete form
+        raise NoReading("Claude's reply was not a complete form. Try again.") from error
     if reply.stop_reason != "end_turn" or reply.parsed_output is None:
         raise NoReading(f"Claude stopped without a usable reading ({reply.stop_reason}).")
     return reply.parsed_output

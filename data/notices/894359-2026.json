@@ -83,5 +83,14 @@
    "label": "Award criterion",
    "text": "Świadczenie nieodpłatnej asysty technicznej przez okres 1 miesiąca po zakończeniu podstawowego czasu trwania umowy: Punkty za kryterium „Świadczenie nieodpłatnej asysty technicznej przez okres 1 miesiąca po zakończeniu podstawowego czasu trwania umowy” zostaną przyznane zgodnie z formułą: - Deklaruję świadczenie nieodpłatnej asysty technicznej przez okres 1 miesiąca po zakończeniu podstawowego czasu trwania umowy – 10 pkt - Nie deklaruję świadczenia nieodpłatnej asysty technicznej przez okres 1 miesiąca po zakończeniu podstawowego czasu trwania umowy – 0 pkt Maksymalna liczba punktów w tym kryterium wynosi 10. Uwaga 1: W ramach tego kryterium Wykonawca będzie oceniany za zadeklarowanie lub niezadeklarowanie świadczenia nieodpłatnej asysty technicznej przez okres 1 miesiąca po zakończeniu podstawowego czasu trwania umowy. Uwaga 2: Nieodpłatna asysta świadczona będzie bezpośrednio po zakończeniu trwania podstawowego czasu umowy, tj. od dnia następnego po dniu zakończenia trwania podstawowego czasu umowy. Uwaga 3: W przypadku, gdy Wykonawca nie zaznaczy żadnej z opcji, Zamawiający przyjmie, że Wykonawca nie deklaruje świadczenia dodatkowej asysty i oferta otrzyma 0 punktów w tym kryterium. [weight 10]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2026-12-30",
+   "reserved": false
+  }
  ]
 }

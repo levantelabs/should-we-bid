@@ -158,5 +158,28 @@
    "label": "LOT-0003 · Award criterion",
    "text": "Preis: Die Ermittlung des wirtschaftlichsten Angebots erfolgt anhand der einfachen Richtwertmethode. Die Angaben hier erfolgen aus rein technischen Gründen. [weight 50.00]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-26",
+   "reserved": false
+  },
+  {
+   "id": "LOT-0002",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-26",
+   "reserved": false
+  },
+  {
+   "id": "LOT-0003",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-26",
+   "reserved": false
+  }
  ]
 }

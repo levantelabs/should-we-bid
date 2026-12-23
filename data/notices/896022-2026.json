@@ -90,5 +90,14 @@
    "label": "Award criterion",
    "text": "Konzeption: Die Bieter sollen mit dem Angebot konzeptionelle Ausführungen zu folgenden Themen abgeben: o Projektmanagement o Konfiguration und Einrichtung des Systems o Migration und Datenübernahme o Test und Produktivsetzung o Schulung und Dokumentation Die Ausführungen der Bieter werden anhand der Vollständigkeit und Nachvollziehbarkeit sowie der möglichen Rückschlüsse in Bezug auf die erfolgreiche Umsetzung der Themen bewertet. Es gibt drei Bewertungsabstufungen: 100 / 50 / 0 Punkte. [weight 20]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 215000.0,
+   "currency": "EUR",
+   "deadline": "2027-02-02",
+   "reserved": false
+  }
  ]
 }

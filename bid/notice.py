@@ -1,11 +1,13 @@
 """Turn a TED notice (eForms XML) into plain, labelled text in its original language.
 
-Contact people, e-mail addresses and phone numbers are dropped here, before anything is
-saved or sent to a model. Nothing is translated.
+Contact fields, e-mail addresses and phone numbers with a prefix are dropped here, before
+anything is saved or sent to a model. A name written in the middle of a text can still get through.
+Nothing is translated.
 """
 from __future__ import annotations
 
 import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
 
@@ -26,6 +28,8 @@ PHONE = re.compile(
     r"|(?<!\w)(?:tel|telef\w*|tlf|phone|тел\w*|τηλ\w*|puh|fax|φαξ|факс)\b[.:\s]*[\d(+][\d\s()./-]{5,}\d)",
     re.IGNORECASE,
 )
+# Hungarian notices end with the names and register numbers of the accredited consultants.
+CONSULTANTS = re.compile(r"FAKSZ\s*:.*", re.DOTALL)
 REMOVED = "[contact removed]"
 
 MAX_XML = 5_000_000
@@ -36,6 +40,16 @@ class Item:
     """One labelled piece of text from the notice."""
     label: str
     text: str
+
+
+@dataclass
+class Lot:
+    """What code can check about one lot without reading it."""
+    id: str
+    value: float | None
+    currency: str | None
+    deadline: str
+    reserved: bool
 
 
 @dataclass
@@ -53,6 +67,7 @@ class Notice:
     currency: str | None
     criteria_in_notice: bool
     items: list[Item] = field(default_factory=list)
+    lots: list[Lot] = field(default_factory=list)
 
     @property
     def text(self) -> str:
@@ -63,11 +78,13 @@ class Notice:
 
     @classmethod
     def from_dict(cls, data: dict) -> "Notice":
-        return cls(**{**data, "items": [Item(**i) for i in data["items"]]})
+        return cls(**{**data, "items": [Item(**i) for i in data["items"]],
+                      "lots": [Lot(**i) for i in data["lots"]]})
 
 
 def scrub(text: str) -> str:
-    """Remove e-mail addresses and phone numbers, and tidy the whitespace."""
+    """Remove e-mail addresses, phone numbers and consultants, and tidy the whitespace."""
+    text = CONSULTANTS.sub(REMOVED, unicodedata.normalize("NFC", text))
     text = PHONE.sub(REMOVED, EMAIL.sub(REMOVED, text))
     return re.sub(r"\s+", " ", text).strip()
 
@@ -135,6 +152,8 @@ def parse(xml: str | bytes) -> Notice:
     lang = _first(root, "NoticeLanguageCode") or "ENG"
     publication = _first(root, ".//Publication/NoticePublicationID").lstrip("0")
     project = root.find("ProcurementProject")
+    if project is None:
+        raise ValueError("This notice says nothing about what is being bought.")
     buyer_id = _first(root, "ContractingParty/Party/PartyIdentification/ID")
     buyer = country = ""
     for org in root.iter("Company"):
@@ -165,7 +184,7 @@ def parse(xml: str | bytes) -> Notice:
                             ("MaximumLotsAwardedNumeric", "Most lots you can win")):
         add(name, _first(root, f"TenderingTerms/LotDistribution/{lot_limit}"))
 
-    deadlines: list[str] = []
+    found_lots: list[Lot] = []
     in_notice = False
     lots = [l for l in root.findall("ProcurementProjectLot") if l.find("ID").get("schemeName") == "Lot"]
     for lot in lots or root.findall("ProcurementProjectLot"):
@@ -192,7 +211,6 @@ def parse(xml: str | bytes) -> Notice:
 
         end = _first(process, "TenderSubmissionDeadlinePeriod/EndDate")[:10]
         if end:
-            deadlines.append(end)
             add(f"{tag}Deadline for tenders", f"{end} {_first(process, 'TenderSubmissionDeadlinePeriod/EndTime')[:5]}")
         languages = [LANGUAGES.get(c, c) for c in _texts(terms, "Language/ID")]
         if languages:
@@ -200,6 +218,7 @@ def parse(xml: str | bytes) -> Notice:
         reserved = set(_code(lot, "TendererRequirementTypeCode", "reserved-procurement")) - {"none"}
         if reserved:
             add(f"{tag}Reserved participation", ", ".join(sorted(reserved)))
+        found_lots.append(Lot(lot_id, amount, cur, end, bool(reserved)))
         clearance = _first(terms, "SecurityClearanceTerm/Code")
         if clearance and clearance != "false":
             add(f"{tag}Security clearance required", clearance)
@@ -234,10 +253,11 @@ def parse(xml: str | bytes) -> Notice:
         buyer=buyer,
         title=title,
         published=_first(root, ".//Publication/PublicationDate")[:10],
-        deadline=min(deadlines, default=""),
+        deadline=max((l.deadline for l in found_lots), default=""),  # the last chance to bid for something
         cpv=list(dict.fromkeys(_code(root, "ItemClassificationCode", "cpv"))),
         value=value,
         currency=currency,
         criteria_in_notice=in_notice,
         items=items,
+        lots=found_lots,
     )

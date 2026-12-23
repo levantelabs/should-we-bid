@@ -80,5 +80,14 @@
    "label": "Award criterion",
    "text": "Skrócenie czasu usunięcia błędów kategorii B - 25% [weight 25]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0002",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-12",
+   "reserved": false
+  }
  ]
 }

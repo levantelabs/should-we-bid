@@ -139,5 +139,14 @@
    "label": "Award criterion",
    "text": "Offerta economicamente più vantaggiosa"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 1020199.6,
+   "currency": "EUR",
+   "deadline": "2027-01-22",
+   "reserved": false
+  }
  ]
 }

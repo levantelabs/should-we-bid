@@ -85,5 +85,14 @@
    "label": "Award criterion",
    "text": "The procurement concerns a ticketing system delivered as a cloud service, including set-up, training, operation and user support. The delivery is digital, with little or no travel and without paper or other consumables, so the climate footprint and environmental impact are insignificant. Energy use in the data centres may cause a certain footprint in the supply chain, but the economic operator's influence over it is very limited. Climate and environmental requirements are therefore not set in the requirements specification, and climate and environment are not used as an award criterion, cf. section 5b, third paragraph of the Public Procurement Act. [weight 0]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-02-05",
+   "reserved": false
+  }
  ]
 }

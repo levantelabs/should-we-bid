@@ -75,5 +75,14 @@
    "label": "Award criterion",
    "text": "Solución técnica y funcional. [weight 45]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-25",
+   "reserved": false
+  }
  ]
 }

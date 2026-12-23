@@ -63,5 +63,14 @@
    "label": "Contract condition",
    "text": "Einzureichende Unterlagen: * Mit dem Angebot ** Mittels Eigenerklärung: - Angebotsschreiben (Formular 324 EU): ausgefülltes und unterschriebenes Angebotsschreiben. Hinweis: Fehlt dieser Vordruck so gilt das Angebot als nicht abgegeben und muss vom Vergabeverfahren ausgeschlossen. werden. Eine Nachreichung ist nicht möglich! - Eigenerklärung Ausschlussgründe (Formular 521 EU ): Eigenerklärung Ausschlussgründe (Hinweis: von Mitgliedern der Bietergemeinschaft und allen Subunternehmen zu unterzeichnen s. Formular 312_322 EU). - Leistungsverzeichnis: ausgefülltes Leistungsverzeichnis Hinweis: Es wird ausdrücklich darauf hingewiesen, dass das Leistungsverzeichnis vom Bieter vollständig und eindeutig ausgefüllt werden muss. Sind die erforderlichen Stellen nicht ausgefüllt, angekreuzt oder fehlt der Preis, führt dies zum Ausschluss des Angebotes, da für den Auftraggeber nicht erkennbar ist, ob das Angebot vollständig ist. Freigelassene Felder sind keine zulässigen Angaben. - soweit zutreffe"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-02-12",
+   "reserved": false
+  }
  ]
 }

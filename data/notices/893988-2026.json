@@ -62,5 +62,14 @@
    "label": "Award criterion",
    "text": "Propuesta Técnica. [weight 30]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-30",
+   "reserved": false
+  }
  ]
 }

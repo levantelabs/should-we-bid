@@ -70,5 +70,14 @@
    "label": "Award criterion",
    "text": "70 punti parte tecnica - 30 punti parte economica"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 1800000.0,
+   "currency": "EUR",
+   "deadline": "2027-02-10",
+   "reserved": false
+  }
  ]
 }

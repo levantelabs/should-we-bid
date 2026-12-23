@@ -71,5 +71,14 @@
    "label": "Award criterion",
    "text": "Nettó összesen ajánlati ár"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-15",
+   "reserved": false
+  }
  ]
 }

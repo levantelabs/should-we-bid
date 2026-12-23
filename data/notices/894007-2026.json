@@ -90,5 +90,14 @@
    "label": "Award criterion",
    "text": "Certifikat Stručnjaka za razvoj aplikacija: Naručitelj je kao šesti kriterij odredio specifično znanje Stručnjaka za razvoj aplikacija, za kojeg je Ponuditelj dokazao sposobnost iz Dokumentacije, u vidu posjedovanja certifikata ORACLE CERTIFIED PROFESSIONAL, JAVA SE 6 Programmer ili novijeg certifikata ili jednakovrijedno. Naručitelj je odredio ovaj kriterij za odabir, s obzirom na procijenjenu vrijednost nabave te ozbiljnost i složenost predmeta nabave, kao i predviđeno trajanje provedbe predmeta nabave, te utjecaj kvalitete stručnjaka na kvalitetno izvršenje usluga koje su predmet nabave, a koje su usluge detaljno opisane u Projektnom zadatku. Posjedovanje predmetnog certifikata znači da stručnjak ima napredne vještine i znanja iz programiranja u jeziku Java, prema industrijskim standardima koje propisuje Oracle. Naime, web servisi razvijeni su na java platformi i trenutačno se koriste za potrebe dostavljanja podataka o mikročipiranju i cijepljenju životinja, za potrebe razmjene podataka između mobilnih aplikacija i središnje baze podataka te automatsko punjenje JIC modula podacima iz IT sustava skloništa. Naručitelj će bodove dodjeljivati samo za predloženog Stručnjaka za razvoj aplikacija. [weight 5]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": 240000.0,
+   "currency": "EUR",
+   "deadline": "2027-01-22",
+   "reserved": false
+  }
  ]
 }

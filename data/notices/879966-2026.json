@@ -79,5 +79,14 @@
    "label": "Award criterion",
    "text": "Κ4 Οργάνωση, διοίκηση και λειτουργία Ομάδας Έργου: Λi = 0,8 * ( Βi / Βmax ) + 0,2 * (Kmin/Ki) [weight 30]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 419354.84,
+   "currency": "EUR",
+   "deadline": "2027-01-22",
+   "reserved": false
+  }
  ]
 }

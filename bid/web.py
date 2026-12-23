@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from .decide import decide
-from .library import SAVED_ON, company, fetch, number_of, saved
+from .library import SAVED_ON, company, fetch, number_of, out_of_date, saved
 from .notice import Notice
 from .read import NoReading, Reading, read
 
@@ -26,10 +26,8 @@ added: dict[str, tuple[Notice, Reading]] = {}  # notices read since the server s
 
 
 class Figures(BaseModel):
-    """The numbers of the company that the page lets you change."""
-    turnover: float = Field(ge=0, le=1e12)
-    largest_contract: float = Field(ge=0, le=1e12)
-    insurance: float = Field(ge=0, le=1e12)
+    """What the page lets you change without reading anything again."""
+    largest_contract: float = Field(gt=0, le=1e12)
 
 
 class Ask(BaseModel):
@@ -45,14 +43,6 @@ def has_key() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
 
 
-def with_figures(figures: Figures) -> dict:
-    changed = dict(company())
-    latest = max(changed["turnover_eur"])
-    changed["turnover_eur"] = {**changed["turnover_eur"], latest: figures.turnover}
-    changed["largest_contract_eur"], changed["liability_insurance_eur"] = figures.largest_contract, figures.insurance
-    return changed
-
-
 def row(notice: Notice, reading: Reading, who: dict, today: date) -> dict:
     head = {k: getattr(notice, k) for k in ("id", "url", "language", "country", "buyer", "title", "deadline", "value", "currency")}
     return {**head, **decide(notice, reading, who, today)}
@@ -65,12 +55,13 @@ def page():
 
 @app.get("/api/start")
 def start():
-    return {"can_read": has_key(), "company": company(), "saved_on": SAVED_ON}
+    return {"can_read": has_key(), "company": company(), "saved_on": SAVED_ON,
+            "out_of_date": out_of_date()}
 
 
 @app.post("/api/decide")
 def decide_all(figures: Figures):
-    who = with_figures(figures)
+    who = {**company(), "largest_contract_eur": figures.largest_contract}
     rows = [row(n, r, who, date.fromisoformat(SAVED_ON)) for n, r in saved().values()]
     return [row(n, r, who, date.today()) for n, r in added.values()] + rows
 

@@ -70,5 +70,14 @@
    "label": "Contract condition",
    "text": "Compliance with the Federal Act on Compliance with Collective Agreements (BTTG)"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-05",
+   "reserved": false
+  }
  ]
 }

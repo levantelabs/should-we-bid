@@ -73,5 +73,14 @@
    "label": "Award criterion",
    "text": "Price: See the tender documentation [weight 20]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": 15000000.0,
+   "currency": "NOK",
+   "deadline": "2027-02-05",
+   "reserved": false
+  }
  ]
 }

@@ -3,6 +3,7 @@
 python -m evals.run prompts FOLDER     write one file per notice with what the model is asked
 python -m evals.run api NAME           read every notice through the API (needs a key, costs money)
 python -m evals.run grade [NAME ...]   mark the saved readings
+python -m evals.run repeat             mark the readings repeated with the answer key off the disk
 """
 import json
 import sys
@@ -29,8 +30,8 @@ def side(verdict: str) -> str:
     return "skip" if verdict == "skip" else "go"
 
 
-def grade(name: str, which: str = "test") -> dict:
-    readings = json.loads((RESULTS / f"{name}.json").read_text(encoding="utf-8"))
+def grade(name: str, which: str = "test", folder: Path = RESULTS) -> dict:
+    readings = json.loads((folder / f"{name}.json").read_text(encoding="utf-8"))
     tally = {k: [0, 0] for k in ("verdict", "missed", "wasted", "checks", "firm", "invented", "quotes", *CHECKS)}
     misses, by_language = [], {}
 
@@ -39,7 +40,7 @@ def grade(name: str, which: str = "test") -> dict:
         tally[key][1] += 1
 
     for number, key in KEY.items():
-        if key["set"] != which:
+        if key["set"] != which or number not in readings:
             continue
         n = notice(number)
         result = decide(n, Reading(**readings[number]), COMPANY, TODAY)
@@ -110,6 +111,10 @@ def main(argv: list[str]):
             print("  by language:", ", ".join(f"{k} {a}/{b}" for k, (a, b) in sorted(result["by_language"].items())))
             for miss in result["misses"]:
                 print("   -", miss)
+    elif command == "repeat":
+        for path in sorted((HERE / "repeat").glob("*.json")):
+            score = grade(path.stem, folder=path.parent)["score"]
+            print(path.stem, ", ".join(f"{NAMES[k]} {score[k][0]}/{score[k][1]}" for k in ("verdict", "checks", "quotes")))
     else:
         sys.exit(__doc__)
 

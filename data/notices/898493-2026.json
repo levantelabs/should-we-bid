@@ -84,5 +84,14 @@
    "label": "Award criterion",
    "text": "Projektleitung: Qualifikation und Erfahrung der vorgesehenen Projektleitung (insb. anhand von persönlichen Referenzen; ggf. inkl. Präsentation) [weight 20.0]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-13",
+   "reserved": false
+  }
  ]
 }

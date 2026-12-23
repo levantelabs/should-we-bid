@@ -5,9 +5,10 @@ import pytest
 from fastapi.testclient import TestClient
 
 from bid import web
-from bid.decide import compare_turnover, decide, euros, find_quote
-from bid.library import company, number_of, saved
-from bid.notice import Item, Notice, parse, scrub
+from bid.decide import compare, decide, euros, find_quote, says_amount
+from bid.__main__ import main
+from bid.library import company, number_of, out_of_date, saved
+from bid.notice import Item, Lot, Notice, parse, scrub
 from bid.read import READ, NoReading, Reading, read
 
 TODAY = date(2026, 12, 23)
@@ -43,10 +44,15 @@ def test_parse_keeps_the_original_language_and_drops_contacts():
     assert "Languages accepted in tenders: German" in n.text
 
 
-@pytest.mark.parametrize("bad", ["not xml", "<Invoice/>", '<!DOCTYPE a [<!ENTITY b "c">]><ContractNotice/>'])
+@pytest.mark.parametrize("bad", ["not xml", "<Invoice/>", "<ContractNotice/>", '<!DOCTYPE a [<!ENTITY b "c">]><ContractNotice/>'])
 def test_parse_refuses_what_is_not_a_notice(bad):
     with pytest.raises(ValueError):
         parse(bad)
+
+
+def test_scrub_removes_the_hungarian_consultants():
+    assert scrub("20) FAKSZ: Dr. Minta Anna 00001") == "20) [contact removed]"
+    assert not any("FAKSZ" in n.text for n, _ in saved().values())
 
 
 def test_scrub_leaves_amounts_and_codes_alone():
@@ -59,6 +65,44 @@ def test_quote_may_differ_in_spaces_but_not_in_words():
     assert find_quote(n, "Mindestumsatz von 600.000 Euro") is None
     assert find_quote(n, "destumsatz von 500.000 Euro") is None  # starts inside a word
     assert find_quote(n, "Euro") is None
+    assert find_quote(n, "Mindestumsatz von 50.0000 Euro") is None
+    assert find_quote(notice("worth 15 million euros"), "worth 1.5 million euros") is None
+
+
+@pytest.mark.parametrize("quote,amount,said", [
+    ("Mindestumsatz von 500.000 Euro", 500_000, True), ("Mindestumsatz von 500.000 Euro", 5_000_000, False),
+    ("1.500.000,00 lei", 1.5e6, True), ("1,500,000.00 lei", 1.5e6, True), ("mindestens 1,5 Mio. EUR", 1.5e6, True),
+    ("35.000.000,- Ft", 35e6, True), ("2 000 000 kr", 2e6, True), ("1,5", 1.5e6, False), ("100 % of the budget", 2.9e6, False)])
+def test_the_amount_must_be_in_the_quote(quote, amount, said):
+    assert says_amount(quote, amount) is said
+
+
+def test_a_wrong_amount_cannot_rule_out_a_tender():
+    r = reading(turnover={"status": "met", "quote": "Mindestumsatz von 500.000 Euro", "amount": 5e6, "currency": "EUR",
+                          "basis": "each_year", "years": 3})
+    assert decide(notice("Mindestumsatz von 500.000 Euro im Jahr"), r, company(), TODAY)["verdict"] == "ask"
+
+
+def test_a_currency_without_a_rate_is_asked_about():
+    assert decide(notice("x", value=9e8, currency="GBP"), reading(), company(), TODAY)["verdict"] == "ask"
+
+
+OPEN = Lot("LOT-1", 200_000, "EUR", "2027-03-01", False)
+
+
+@pytest.mark.parametrize("other,verdict", [
+    (Lot("LOT-2", 3e6, "EUR", "2027-03-01", False), "ask"), (Lot("LOT-2", 1, "EUR", "2026-12-01", False), "ask"),
+    (Lot("LOT-2", 1, "EUR", "2027-03-01", True), "ask"), (OPEN, "look")])
+def test_one_closed_lot_does_not_close_the_tender(other, verdict):
+    assert decide(notice("x", value=3.2e6, currency="EUR", lots=[OPEN, other]), reading(), company(), TODAY)["verdict"] == verdict
+    if other is not OPEN:
+        assert decide(notice("x", lots=[other, other]), reading(), company(), TODAY)["verdict"] == "skip"
+
+
+def test_a_condition_with_a_false_quote_is_still_shown():
+    r = reading(other=[{"condition": "Needs a licence.", "quote": "eine Lizenz ist erforderlich"}])
+    result = decide(notice("Eine neue Webseite"), r, company(), TODAY)
+    assert result["verdict"] == "ask" and "not in the notice" in result["facts"][0]["text"]
 
 
 def test_quote_works_beyond_latin_letters():
@@ -71,8 +115,8 @@ def test_quote_works_beyond_latin_letters():
     ("each_year", 5, 1, "check"),
 ])
 def test_turnover_sums(basis, years, amount, status):
-    check = {"amount": amount, "currency": "EUR", "basis": basis, "years": years}
-    assert compare_turnover(check, company())["status"] == status
+    check = {"status": "check", "quote": str(amount), "amount": amount, "currency": "EUR", "basis": basis, "years": years}
+    assert compare("turnover", check, company())["status"] == status
 
 
 def test_currencies():
@@ -94,7 +138,9 @@ def test_a_requirement_that_is_not_in_the_notice_cannot_rule_out_a_tender():
 
 
 def test_size_and_deadline():
-    say = lambda **f: decide(notice("x", **f), reading(), company(), TODAY)
+    def say(deadline="2027-03-01", **f):
+        lots = [Lot("LOT-1", None, None, deadline, False)]
+        return decide(notice("x", deadline=deadline, lots=lots, **f), reading(), company(), TODAY)
     assert say(value=1_500_000, currency="EUR")["verdict"] == "look"
     assert say(value=1_500_001, currency="EUR")["verdict"] == "skip"
     assert say(deadline="2026-12-22")["verdict"] == "skip"
@@ -142,12 +188,12 @@ def page(monkeypatch):
     return TestClient(web.app, base_url="http://localhost")
 
 
-FIGURES = {"turnover": 2_100_000, "largest_contract": 1_500_000, "insurance": 1_000_000}
+FIGURES = {"largest_contract": 1_500_000}
 
 
 def test_page_recalculates_without_a_model(page):
     verdicts = lambda f: {r["id"]: r["verdict"] for r in page.post("/api/decide", json=f).json()}
-    before, after = verdicts(FIGURES), verdicts({**FIGURES, "largest_contract": 2_000_000})
+    before, after = verdicts(FIGURES), verdicts({"largest_contract": 2_000_000})
     assert [i for i in before if before[i] != after[i]] == ["893988-2026"]
     assert after["893988-2026"] == "look"
 
@@ -156,7 +202,7 @@ def test_page_errors(page):
     assert page.get("/api/notice/1-2026").status_code == 404
     assert page.post("/api/read", json={"notice": "nothing"}).status_code == 422
     assert page.post("/api/read", json={"notice": "111111-2026"}).status_code == 403
-    assert page.post("/api/decide", json={**FIGURES, "turnover": -1}).status_code == 422
+    assert page.post("/api/decide", json={"largest_contract": 0}).status_code == 422
     assert page.get("/", headers={"host": "evil.example"}).status_code == 400
 
 
@@ -166,6 +212,27 @@ def test_page_reads_a_new_notice(page, monkeypatch):
     monkeypatch.setattr(web, "read", lambda n, c: reading())
     assert page.post("/api/read", json={"notice": "123456-2026"}).json() == {"id": "123456-2026"}
     assert page.post("/api/decide", json=FIGURES).json()[0]["id"] == "123456-2026"
+
+
+def test_saved_readings_match_the_company():
+    assert not out_of_date()
+
+
+def test_a_reply_cut_short_is_not_a_reading():
+    def cut(**_):
+        Reading.model_validate_json('{"summary": "x"}')
+    with pytest.raises(NoReading):
+        read(notice("x"), company(), SimpleNamespace(messages=SimpleNamespace(parse=cut)))
+
+
+@pytest.mark.parametrize("argv", [["hello"], ["111111-2026"], ["--reread"]])
+def test_command_line_says_what_is_wrong(argv, monkeypatch):
+    for key in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"):
+        monkeypatch.delenv(key, raising=False)
+    monkeypatch.setattr("sys.argv", ["bid", *argv])
+    with pytest.raises(SystemExit) as stop:
+        main()
+    assert isinstance(stop.value.code, str)
 
 
 def test_published_scores_still_hold():

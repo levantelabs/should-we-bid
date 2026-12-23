@@ -25,7 +25,7 @@ The key, the form and the scoring rules were committed before any model was meas
   chasing one it cannot win.
 - **Checks**: six per notice. Also counted alone: the checks where the key accepts only one answer.
 - **Invented requirements**: the notice sets no level, and the model says the company meets or misses one.
-- **Quotes not in the notice**: looked up by code, letter by letter.
+- **Quotes not in the notice**: looked up by code, word by word.
 
 It is compared with doing it the usual way, a filter on the notice's subject codes (CPV 72 and 48, IT services and
 software), and with skipping everything.
@@ -43,7 +43,12 @@ after the key had been taken off the disk:
 | Sonnet 5.6 | 9 | 8 of 8 | 54 of 54 | 0 |
 | Opus 5.6 | 12 | 9 of 9 | 72 of 72 | 0 |
 
-The saved readings are in `results/`. To mark them again: `python -m evals.run grade`.
+The saved readings are in `results/` and `repeat/`. To mark them again: `python -m evals.run grade` and
+`python -m evals.run repeat`.
+
+After measuring, an outside review found errors in the code that decides, and they were fixed: tenders with several lots,
+amounts that are not in their quote, and a stricter search for quotes. The key, the form and the readings did not change,
+and neither did any score.
 
 ## The mistakes
 

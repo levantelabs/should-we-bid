@@ -62,5 +62,14 @@
    "label": "Award criterion",
    "text": "Exigences techniques [weight 10]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-26",
+   "reserved": false
+  }
  ]
 }

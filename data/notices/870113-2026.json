@@ -90,5 +90,14 @@
    "label": "Award criterion",
    "text": "Celková cena za predmet zákazky v EUR bez DPH: Ponuky sa vyhodnocujú na základe najnižšej ceny podľa § 44 ods. 3 písm. c) ZVO. Jediným kritériom je celková cena za predmet zákazky v EUR bez DPH uvedená v hárku „Sumarizácia“ Prílohy č. 5 súťažných podkladov (Cenová kalkulácia) ako súčet ceny za Katalóg požiadaviek, ceny licencií a softvéru tretích strán, ceny podpory prevádzky za celé obdobie podpory a ceny služieb rozvoja v predpokladanom rozsahu 1 225 človekodní. Na prvom mieste v poradí sa umiestni ponuka s najnižšou celkovou cenou. Pravidlá uplatnenia kritéria sú uvedené v časti A.2 Kritériá na vyhodnotenie ponúk a pravidlá ich uplatnenia (Príloha č. 4) súťažných podkladov."
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 4874619.99,
+   "currency": "EUR",
+   "deadline": "2027-02-01",
+   "reserved": false
+  }
  ]
 }

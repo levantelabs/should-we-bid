@@ -74,5 +74,14 @@
    "label": "Award criterion",
    "text": "1 Memoria técnica de la oferta 2 Programa de trabajo 3 Organización del equipo. [weight 49]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-02-02",
+   "reserved": false
+  }
  ]
 }

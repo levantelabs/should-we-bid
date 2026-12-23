@@ -76,5 +76,14 @@
    "label": "Award criterion",
    "text": "Bedste forhold mellem pris og kvalitet: Til underkriteriet 2. Kvalitet i opgaveudførslen er der tilknyttet 4 delkriterier, som evalueres på baggrund af Tilbudsgivers besvarelse af konkurrencekravene i Bilag 1.1, 3.6, 3.7, 3.8, 3.9 og 14.1 Leverandørens besvarelse. Tilbudsgivers besvarelse evalueres af en brugergruppe, som er udpeget af Ordregiver. Tilbudsgivers besvarelse indgår i evaluering af underkriteriet ”Kvalitet i opgaveudførslen”, jf. Udbudsbetingelsernes punkt 11.1 Endelig evalueringsbeløb – ”Bedste forhold mellem kvalitet og pris” og punkt 11.3 Underkriterium 2. Kvalitet i opgaveudførslen (65%). Delkriterierne er indbyrdes vægtet forskelligt og er som følger: Delkriterie A: Funktionelle krav (50%) Delkriterie B: Brugervenlighed (25%) Delkriterie C: Krav til it-arkitektur og driftsafvikling (10%) Delkriterie D: Leverancesikkerhed (15%) [weight 65]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-29",
+   "reserved": false
+  }
  ]
 }

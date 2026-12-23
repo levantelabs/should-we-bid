@@ -94,5 +94,14 @@
    "label": "Contract condition",
    "text": "Keine"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": null,
+   "currency": null,
+   "deadline": "2027-01-20",
+   "reserved": false
+  }
  ]
 }

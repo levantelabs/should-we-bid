@@ -70,5 +70,14 @@
    "label": "Award criterion",
    "text": "iskustvo stručnjaka: Iskustvo stručnjaka iz popisa/izjave ponuditelja o tehničkim stručnjacima ili/i tehničkim tijelima koji će biti uključeni u ugovor. Detaljni opis: I. Iskustvo stručnjaka - voditelj projekta (navedenih u Popisu-izjavi ponuditelja o tehničkim stručnjacima ili tehničkim tijelima koji će biti uključeni u ugovor) kao voditelja projekta izrade web rješenja ili drugog programskog rješenja s web sučeljem. II. Iskustvo stručnjaka - vodeći stručnjak za integracije (backend) (navedenih u Popisu-izjavi ponuditelja o tehničkim stručnjacima ili tehničkim tijelima koji će biti uključeni u ugovor) u vođenju i upravljanju projektima izrade web rješenja sa sustavom za upravljanje sadržajem (CMS) koje uključuje najmanje jednu integraciju putem API-ja ili web servisa (SOAP, REST ili jednakovrijedno) s drugim informacijskim sustavom. III. Iskustvo stručnjaka - lead Developer/arhitekt (navedenih u Popisu-izjavi ponuditelja o tehničkim stručnjacima ili tehničkim tijelima koji će biti uključeni u ugovor) u vođenju i upravljanju projektima izrade web rješenja sa sustavom za upravljanje sadržajem (CMS) koje uključuje najmanje jednu integraciju putem API-ja ili web servisa (SOAP, REST ili jednakovrijedno) s drugim informacijskim sustavom. IV. Iskustvo stručnjaka UX/UI dizajner (navedenih u Popisu-izjavi ponuditelja o tehničkim stručnjacima ili tehničkim tijelima koji će biti uključeni u ugovor) u dizajnu web rješenja s dokazanom usklađenošću sa standardom WCAG 2.1 razine AA ili višom (npr. objavljena izjava o pristupačnosti ili izvješće o provjeri pristupačnosti) V. Iskustvo stručnjaka u implementaciji, udomljavanju ili povezivanju informacijskih sustava u infrastrukturu Centra dijeljenih usluga Detaljne upute u svezi kriterija odabira ponude su navedene u dokumentu \"Kriteriji odabira ponude\" koji je priložen ovoj dokumentaciji o nabavi. [weight 60]"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0000",
+   "value": 250000.0,
+   "currency": "EUR",
+   "deadline": "2027-01-25",
+   "reserved": false
+  }
  ]
 }

@@ -13,7 +13,7 @@ header { background:#fff; border-bottom:1px solid var(--line); padding:14px 24px
 h1 { font-size:21px; margin:0; letter-spacing:-.01em } header p { margin:2px 0 0; color:var(--soft); max-width:64ch }
 .who { flex:1 1 380px } .figures { display:flex; gap:12px; flex-wrap:wrap }
 label { font-size:13px; color:var(--soft); display:grid; gap:3px }
-input { font:inherit; color:var(--ink); padding:7px 9px; border:1px solid #96a1ab; border-radius:5px; width:138px; background:#fff }
+input { font:inherit; color:var(--ink); padding:7px 9px; border:1px solid #96a1ab; border-radius:5px; width:190px; background:#fff }
 button { font:inherit; color:inherit; cursor:pointer }
 :focus-visible { outline:3px solid #6fa8dc; outline-offset:1px }
 main { display:grid; grid-template-columns:minmax(290px,1fr) minmax(330px,1.15fr) minmax(330px,1.3fr); height:calc(100vh - var(--top,90px)) }
@@ -48,9 +48,7 @@ mark { background:var(--mark); color:inherit; padding:2px 0; box-decoration-brea
 <header>
   <div class="who"><h1>Should We Bid?</h1><p id="who"></p></div>
   <div class="figures" id="figures">
-    <label>Turnover last year, €<input inputmode="numeric" name="turnover"></label>
-    <label>Largest contract, €<input inputmode="numeric" name="largest_contract"></label>
-    <label>Insurance, €<input inputmode="numeric" name="insurance"></label>
+    <label>Largest contract it can take, €<input inputmode="numeric" name="largest_contract" maxlength="15"></label>
   </div>
 </header>
 <main>
@@ -59,7 +57,7 @@ mark { background:var(--mark); color:inherit; padding:2px 0; box-decoration-brea
     <p id="say" role="status"></p>
     <p id="tally"></p>
     <div id="list"></div>
-    <p class="small">Notices © European Union, <a href="https://ted.europa.eu">TED</a>, contact details removed. Judged as of 23 December 2026. Exchange rates are round example figures.</p>
+    <p class="small">Notices © European Union, <a href="https://ted.europa.eu">TED</a>, contact details left out. Judged as of 23 December 2026. Exchange rates are round example figures.</p>
   </nav>
   <section class="form" id="form" aria-label="The decision"></section>
   <section class="notice" id="notice" aria-label="The original notice"></section>
@@ -98,7 +96,7 @@ function list(before = {}) {
     return [head, ...mine.map(r => {
       const b = el("button", "row" + (before[r.id] && before[r.id] !== v ? " moved" : ""), r.summary);
       b.append(el("small", "", `${r.language}, ${land(r.country)}. ${why(r)}`));
-      b.setAttribute("aria-current", r.id === current); b.onclick = () => { current = r.id; list(); open(r, true) };
+      b.setAttribute("aria-current", r.id === current); b.onclick = () => { current = r.id; document.querySelectorAll(".row").forEach(x => x.setAttribute("aria-current", x === b)); open(r, true) };
       return b;
     })];
   }));
@@ -141,21 +139,28 @@ function open(r, jump) {
     add(c.name[0].toUpperCase() + c.name.slice(1), ...STATE[c.status], c.status === "not_stated" ? [c.requirement] : [c.requirement, c.sum || c.reason], c.quote, c.place));
   box.scrollTop = 0;
   // Start with what decides it: the first problem, or the first requirement met beyond the work itself.
-  const quotes = [...box.querySelectorAll(".check:not(:has(.muted)) .quote")], first = (r.verdict === "look" && quotes[1]) || quotes[0] || box.querySelector(".quote");
+  const quotes = [...box.querySelectorAll(".check:has(em.skip) .quote, .check:has(em.ask) .quote, .check:has(em.look) .quote")], first = (r.verdict === "look" && quotes[1]) || quotes[0] || box.querySelector(".quote");
   if (innerWidth <= 980) { original(r, null, false); if (jump) box.scrollIntoView() }
   else if (first) first.click(); else original(r, null, false);
 }
 
-const number = i => Number(i.value.replace(/[^\d]/g, ""));
+let limit = 0;
 async function refresh(first) {
   const before = Object.fromEntries(rows.map(r => [r.id, r.verdict])), old = rows.find(r => r.id === current);
-  rows = await get("/api/decide", Object.fromEntries([...$("#figures").querySelectorAll("input")].map(i => [i.name, number(i)])));
+  rows = await get("/api/decide", { largest_contract: limit });
   list(before);
   const now = rows.find(r => r.id === current);
   if (first || JSON.stringify(old) !== JSON.stringify(now)) open(now, false);
 }
 let timer;
-$("#figures").oninput = e => { const i = e.target; i.value = number(i).toLocaleString("en-GB"); clearTimeout(timer); timer = setTimeout(() => refresh().catch(x => $("#say").textContent = x.message), 200) };
+const figure = $("#figures input"), format = () => figure.value = limit.toLocaleString("en-GB");
+figure.oninput = () => {  // "2,000,000", "2 000 000" and "2000000" are fine; anything else waits until it is
+  clearTimeout(timer);
+  const typed = figure.value.replace(/[,\s]/g, ""), good = /^\d{1,12}$/.test(typed) && Number(typed) > 0;
+  figure.setAttribute("aria-invalid", !good);
+  if (good) timer = setTimeout(() => { limit = Number(typed); $("#say").textContent = ""; refresh().catch(x => $("#say").textContent = x.message) }, 200);
+};
+figure.onblur = () => setTimeout(() => { format(); figure.setAttribute("aria-invalid", false) }, 220);
 $(".new").onsubmit = async e => {
   e.preventDefault(); const b = e.target.querySelector("button"), say = $("#say"); b.disabled = true; b.textContent = "Reading"; say.textContent = "";
   try { const r = await get("/api/read", { notice: e.target.querySelector("input").value }); current = r.id; await refresh(true); $(".row[aria-current=true]")?.scrollIntoView({ block: "center" }) }
@@ -164,10 +169,10 @@ $(".new").onsubmit = async e => {
 const size = () => document.documentElement.style.setProperty("--top", $("header").offsetHeight + "px");
 addEventListener("resize", size);
 get("/api/start").then(s => {
-  const c = s.company, last = Object.keys(c.turnover_eur).sort().pop();
+  const c = s.company;
   $("#who").textContent = `34 public tenders in 15 languages, read for ${c.name}, an invented company: ${c.people} people in ${c.country} who build and maintain web applications.`;
-  const v = { turnover: c.turnover_eur[last], largest_contract: c.largest_contract_eur, insurance: c.liability_insurance_eur };
-  $("#figures").querySelectorAll("input").forEach(i => i.value = v[i.name].toLocaleString("en-GB"));
+  limit = c.largest_contract_eur; format();
+  if (s.out_of_date) $("#say").textContent = "data/company.json has changed since these notices were read. Run bid --reread.";
   size(); return refresh(true);
 }).catch(x => $("#say").textContent = x.message);
 </script>

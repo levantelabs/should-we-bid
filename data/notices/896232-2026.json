@@ -99,5 +99,14 @@
    "label": "Award criterion",
    "text": "Λi = 0,8 * ( Βi / Βmax ) + 0,2 * (Kmin/Ki)"
   }
+ ],
+ "lots": [
+  {
+   "id": "LOT-0001",
+   "value": 2419354.84,
+   "currency": "EUR",
+   "deadline": "2027-01-25",
+   "reserved": false
+  }
  ]
 }
