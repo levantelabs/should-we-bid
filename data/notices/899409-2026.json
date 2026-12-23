@@ -1,0 +1,45 @@
+{
+ "id": "899409-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/899409-2026",
+ "language": "Swedish",
+ "country": "SWE",
+ "buyer": "Region Stockholm - Hälso- och sjukvårdsnämnden",
+ "title": "Vidaresändning av remiss (VAR)",
+ "published": "2026-12-23",
+ "deadline": "2027-02-09",
+ "cpv": [
+  "72268000",
+  "48180000",
+  "72267100",
+  "72000000"
+ ],
+ "value": 10000000.0,
+ "currency": "SEK",
+ "criteria_in_notice": false,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Vidaresändning av remiss (VAR)"
+  },
+  {
+   "label": "Buyer",
+   "text": "Region Stockholm - Hälso- och sjukvårdsnämnden (SWE)"
+  },
+  {
+   "label": "Description",
+   "text": "Hälso- och sjukvårdsförvaltningen (HSF) i Region Stockholm bjuder in till anbudsgivning för ett molnbaserat system för att tillgodose behovet av en lösning för en informationssäker och stabil vidareförmedling av remisser mellan interna enheter och externa vårdgivare. HSF har i dagsläget en etablerad lösning för vidaresändning av remisser (VAR) till interna och externa vårdgivare för undersökningar inom bild- och funktionsområdet. Nuvarande avtal för denna lösning löper ut och Beställaren avser därför att genomföra en upphandling som säkerställer fortsatt drift och bibehållen funktionalitet i remissflödet. Syftet med upphandlingen är att säkra en stabil, informationssäker och användarvänlig Tjänst. Upphandlingen syftar vidare till att säkerställa att det digitala flödet mellan interna och externa enheter inom bild och funktions-området kan upprätthållas utan avbrott i verksamheten med hög teknisk standard och efterlevnad av gällande lagkrav. Målsättningarna med att upphandla ett nytt avtal för Tjänsten är att säkerställa följande: - Att remissflödet upprätthålls utan risk för avbrott i verksamheten vid övergången till nytt avtal - Att informationssäkerhet, spårbarhet och patientdatasekretess bibehålls eller stärks genom en robust SaaS-lösning - Att integrationer mot Beställarens och Tjänstemottagarnas IT-miljö fungerar stabilt och problemfritt för användarna. - Att den administrativa bördan för såväl interna som externa aktörer är låg genom ett användarvänligt och välfungerande gränssnitt. Den precisa omfattningen av tjänsten beskrivs närmare i upphandlingsdokumenten."
+  },
+  {
+   "label": "Estimated value",
+   "text": "10,000,000 SEK"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-02-09 00:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Swedish"
+  }
+ ]
+}

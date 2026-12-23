@@ -1,0 +1,858 @@
+{
+ "about": "What a careful reader should conclude for each notice and the company in data/company.json. Two readers worked separately; where both answers can be defended, both are listed and either counts. verdict: skip or go; null where a defensible reading leads either way, so it is not scored.",
+ "notices": {
+  "898050-2026": {
+   "set": "build",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated",
+     "met"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "894724-2026": {
+   "set": "build",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "met"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "met",
+     "check"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "893088-2026": {
+   "set": "build",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_met"
+    ],
+    "insurance": [
+     "met"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "879966-2026": {
+   "set": "build",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "893579-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check",
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "met"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "met",
+     "check"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "892166-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "898340-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  },
+  "899458-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "898493-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "894821-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "met",
+     "not_stated"
+    ],
+    "people": [
+     "not_met",
+     "check"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "896022-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met",
+     "check"
+    ],
+    "certificates": [
+     "not_met"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "met",
+     "check"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "890840-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "check",
+     "not_stated",
+     "met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "893988-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "895649-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check",
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  },
+  "893095-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "884226-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  },
+  "891777-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "895630-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "879015-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "check"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "883435-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "met"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "878868-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "895301-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "894007-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "894436-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  },
+  "872288-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met",
+     "check",
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met",
+     "check"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  },
+  "874553-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_met"
+    ],
+    "insurance": [
+     "met"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "894835-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "check",
+     "not_met"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "894359-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "met",
+     "check"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "met"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "896232-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_met",
+     "check"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "not_met"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "897947-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "894216-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "not_met"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_met"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "889829-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "check"
+    ],
+    "turnover": [
+     "met"
+    ],
+    "references": [
+     "met"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "go"
+  },
+  "870113-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "met"
+    ],
+    "references": [
+     "not_met"
+    ],
+    "certificates": [
+     "met",
+     "check"
+    ],
+    "people": [
+     "not_met"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": "skip"
+  },
+  "899409-2026": {
+   "set": "test",
+   "checks": {
+    "work": [
+     "met",
+     "not_met",
+     "check"
+    ],
+    "turnover": [
+     "not_stated"
+    ],
+    "references": [
+     "not_stated"
+    ],
+    "certificates": [
+     "not_stated"
+    ],
+    "people": [
+     "not_stated"
+    ],
+    "insurance": [
+     "not_stated"
+    ]
+   },
+   "verdict": null
+  }
+ }
+}

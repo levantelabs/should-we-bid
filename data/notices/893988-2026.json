@@ -1,0 +1,66 @@
+{
+ "id": "893988-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/893988-2026",
+ "language": "Spanish",
+ "country": "ESP",
+ "buyer": "Dirección General de la Agencia Balear de Digitalización, Ciberseguridad y Telecomunicaciones",
+ "title": "Servicio para el desarrollo de trámites telemáticos sobre la plataforma sistra2 y, si procede, la correspondiente implantación sobre los sistemas de gestión de expedientes del Govern de las Illes Balears",
+ "published": "2026-12-22",
+ "deadline": "2027-01-30",
+ "cpv": [
+  "72200000"
+ ],
+ "value": 1705050.0,
+ "currency": "EUR",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Servicio para el desarrollo de trámites telemáticos sobre la plataforma sistra2 y, si procede, la correspondiente implantación sobre los sistemas de gestión de expedientes del Govern de las Illes Balears"
+  },
+  {
+   "label": "Buyer",
+   "text": "Dirección General de la Agencia Balear de Digitalización, Ciberseguridad y Telecomunicaciones (ESP)"
+  },
+  {
+   "label": "Description",
+   "text": "Servicio para el desarrollo de trámites telemáticos sobre la plataforma sistra2 y, si procede, la correspondiente implantación sobre los sistemas de gestión de expedientes del Govern de las Illes Balears"
+  },
+  {
+   "label": "Estimated value",
+   "text": "1,705,050 EUR"
+  },
+  {
+   "label": "Duration",
+   "text": "36 month(s)"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-30 23:59"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Spanish"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Cifra anual de negocio"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Trabajos realizados"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Experiencia adicional. [weight 20]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Oferta económica. [weight 50]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Propuesta Técnica. [weight 30]"
+  }
+ ]
+}

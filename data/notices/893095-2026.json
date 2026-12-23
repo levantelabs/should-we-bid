@@ -1,0 +1,78 @@
+{
+ "id": "893095-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/893095-2026",
+ "language": "Spanish",
+ "country": "ESP",
+ "buyer": "Presidencia de la Confederación Hidrográfica del Ebro",
+ "title": "Desarrollo de software para la gestión de canales de riego y embalses del Servicio 6º de Explotación y migración de la aplicación monolítica a aplicación web.",
+ "published": "2026-12-22",
+ "deadline": "2027-02-02",
+ "cpv": [
+  "72262000"
+ ],
+ "value": 198279.46,
+ "currency": "EUR",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Desarrollo de software para la gestión de canales de riego y embalses del Servicio 6º de Explotación y migración de la aplicación monolítica a aplicación web."
+  },
+  {
+   "label": "Buyer",
+   "text": "Presidencia de la Confederación Hidrográfica del Ebro (ESP)"
+  },
+  {
+   "label": "Description",
+   "text": "Procedimiento abierto art. 156 LCSP"
+  },
+  {
+   "label": "Estimated value",
+   "text": "198,279.46 EUR"
+  },
+  {
+   "label": "Duration",
+   "text": "4 month(s)"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-02-02 12:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Spanish"
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "Estar prerregistrado en el ROLECE, y declarar que no ha habido modificaciones en los datos registrados"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Cifra anual de negocio"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Trabajos realizados"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Indicación de la parte del contrato que se pretende subcontratar"
+  },
+  {
+   "label": "Contract condition",
+   "text": "Aplicación de medidas para promocionar la igualdad de género."
+  },
+  {
+   "label": "Award criterion",
+   "text": "1 Experiencia del equipo técnico 1. 2 Experiencia del equipo técnico 2. [weight 51]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Precio. [weight 51]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "1 Memoria técnica de la oferta 2 Programa de trabajo 3 Organización del equipo. [weight 49]"
+  }
+ ]
+}

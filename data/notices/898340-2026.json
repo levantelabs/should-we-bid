@@ -1,0 +1,77 @@
+{
+ "id": "898340-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/898340-2026",
+ "language": "English",
+ "country": "NOR",
+ "buyer": "FORSVARSHISTORISK MUSEUM",
+ "title": "26/01468 Procurement of a digital collection platform and general ICT operational services.",
+ "published": "2026-12-23",
+ "deadline": "2027-02-05",
+ "cpv": [
+  "72000000",
+  "48000000",
+  "48800000",
+  "72250000"
+ ],
+ "value": 15000000.0,
+ "currency": "NOK",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "26/01468 Procurement of a digital collection platform and general ICT operational services."
+  },
+  {
+   "label": "Buyer",
+   "text": "FORSVARSHISTORISK MUSEUM (NOR)"
+  },
+  {
+   "label": "Description",
+   "text": "The objective of the procurement is to enter into a contract for the delivery of a digital assembly platform with the accompanying services and for IT operational services. The procurement is divided into two delivery areas: Digital platform: collection management (CMS), management of digital media (DAMS) and a publication system. IT operations: general ICT operational services. The procurement shall together give the Norwegian Defence History Museum (FHM) a secure, stable, future orientated and cost efficient delivery. The delivery shall support the museum's work of administering, documenting, keeping and making the collections available and providing digital services to the public. The delivery includes establishing and transitioning to a new system, including migration, conversion or upgrading of assembly data, media files and accompanying metadata from the current systems to the degree that the offered system requires it. It also includes ongoing operations, management, user support, maintenance and further development within both delivery areas. At the same time, clear interface and good interaction between the delivery areas and other systems and services in MOM's digital eco-system Complete description of the two delivery areas, including scope and requirements for the deliveries, shall be enclosed in the requirement specification."
+  },
+  {
+   "label": "Estimated value",
+   "text": "15,000,000 NOK"
+  },
+  {
+   "label": "Procedure",
+   "text": "The objective of the procurement is to enter into a contract for the delivery of a digital assembly platform with the accompanying services and for IT operational services. The procurement is divided into two delivery areas: Digital platform: collection management (CMS), management of digital media (DAMS) and a publication system. IT operations: general ICT operational services. The procurement shall together give the Norwegian Defence History Museum (FHM) a secure, stable, future orientated and cost efficient delivery. The delivery shall support the museum's work of administering, documenting, keeping and making the collections available and providing digital services to the public. The delivery includes establishing and transitioning to a new system, including migration, conversion or upgrading of assembly data, media files and accompanying metadata from the current systems to the degree that the offered system requires it. It also includes ongoing operations, management, user support, maintenance and further development within both delivery areas. At the same time, clear interface and good interaction between the delivery areas and other systems and services in MOM's digital eco-system Complete description of the two delivery areas, including scope and requirements for the deliveries, shall be enclosed in the requirement specification."
+  },
+  {
+   "label": "Duration",
+   "text": "96 month(s)"
+  },
+  {
+   "label": "Options",
+   "text": "See the tender documentation for a more detailed description."
+  },
+  {
+   "label": "Renewal",
+   "text": "4+2+2"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-02-05 11:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Norwegian"
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "The tenderer is registered in a company register or a trade register in the member state in which the tenderer is established. As described in annex XI of directive 2014/24/EU; suppliers from certain member states may have to fulfil other requirements in the mentioned annex."
+  },
+  {
+   "label": "Contract condition",
+   "text": "See the tender documentation"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Quality: See the tender documentation [weight 80]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Price: See the tender documentation [weight 20]"
+  }
+ ]
+}

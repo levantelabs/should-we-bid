@@ -1,0 +1,71 @@
+{
+  "note": "Invented company. No real business, person or contract is described here.",
+  "name": "Harbour & Pine Software",
+  "country": "Ireland",
+  "founded": 2018,
+  "people": 18,
+  "does": [
+    "Custom web applications for public bodies",
+    "Portals, websites and content management systems",
+    "Data dashboards and reporting",
+    "Maintenance and support of web applications, including ones built by others",
+    "Accessibility work (WCAG 2.1 AA)"
+  ],
+  "does_not_do": [
+    "Sell hardware or install networks",
+    "Resell licences or support for other vendors' products (Oracle, SAP, Microsoft, Splunk and similar)",
+    "ERP, accounting or hospital systems",
+    "Provide staff by the hour under the buyer's direction",
+    "Security operations or penetration testing"
+  ],
+  "turnover_eur": {
+    "2023": 1500000,
+    "2024": 1800000,
+    "2025": 2100000
+  },
+  "largest_contract_eur": 1500000,
+  "liability_insurance_eur": 1000000,
+  "certificates": [
+    "ISO 9001",
+    "ISO/IEC 27001"
+  ],
+  "certificates_note": "Complete list. Anything not named here, the company does not hold.",
+  "references": [
+    {
+      "what": "Citizen portal for a county council, built and maintained",
+      "value_eur": 420000,
+      "finished": "2026-06"
+    },
+    {
+      "what": "Open data dashboard for a transport agency",
+      "value_eur": 260000,
+      "finished": "2025-11"
+    },
+    {
+      "what": "Maintenance of a grants web application for a ministry, 3 years",
+      "value_eur": 180000,
+      "finished": "2026-03"
+    },
+    {
+      "what": "Accessible website and CMS (WCAG 2.1 AA) for a public hospital: built, then supported for 24 months",
+      "value_eur": 95000,
+      "finished": "2025-09"
+    }
+  ],
+  "references_note": "Complete list for the last five years.",
+  "team": [
+    "2 project managers (one with PMP, 9 years of experience)",
+    "9 web developers (5 with more than 5 years of experience, 3 of them specialised in CMS work)",
+    "2 data analysts",
+    "2 testers (one ISTQB Foundation)",
+    "1 UX designer",
+    "2 in sales and administration"
+  ],
+  "works_in": [
+    "English",
+    "Spanish",
+    "German",
+    "Polish"
+  ],
+  "works_in_note": "Bids in other languages go through a translator."
+}

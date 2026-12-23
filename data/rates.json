@@ -1,0 +1,12 @@
+{
+  "note": "Units of each currency per euro. Round figures chosen for this example, not official rates.",
+  "EUR": 1,
+  "BGN": 1.95583,
+  "CZK": 24.5,
+  "DKK": 7.46,
+  "HUF": 385,
+  "NOK": 11.6,
+  "PLN": 4.25,
+  "RON": 5.05,
+  "SEK": 11.0
+}

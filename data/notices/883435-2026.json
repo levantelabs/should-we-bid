@@ -1,0 +1,62 @@
+{
+ "id": "883435-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/883435-2026",
+ "language": "Danish",
+ "country": "DNK",
+ "buyer": "Vejdirektoratet",
+ "title": "Levering af GIS-data for sorte og hvide flader på statsvejnettet.",
+ "published": "2026-12-18",
+ "deadline": "2027-01-26",
+ "cpv": [
+  "72319000"
+ ],
+ "value": 2550000.0,
+ "currency": "DKK",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Levering af GIS-data for sorte og hvide flader på statsvejnettet."
+  },
+  {
+   "label": "Buyer",
+   "text": "Vejdirektoratet (DNK)"
+  },
+  {
+   "label": "Description",
+   "text": "Ordregiver udbyder produktion og levering af GIS-data for befæstede vej- og trafikarealer (sorte flader) og kørebaneafmærkning (hvide flader) på statsvejnettet. Leveranceområdet er statsvejnettet inden for den offentliggjorte AOI (GIS-filen AOI.gpkg); pilotområdet offentliggøres som særskilt GIS-fil (Pilotområde.gpkg) og er en delmængde af AOI. Tilbudsgiver vurderer selv omfanget ud fra AOI.gpkg; de offentliggjorte GIS-filer er bindende, jf. Udbudsbetingelserne, afsnit 2.2. Data produceres ved en dokumenteret, overvejende maskinel og reproducerbar metode på et datagrundlag, som leverandøren vælger, dokumenterer og indestår for. Ordregiver foreslår, at leverancen primært baseres på det senest tilgængelige landsdækkende ortofoto, og at ældre ortofotos, skråfotos, punktskyer, gadebilleder og andre datakilder kan supplere. Data anvendes til belægningsvedligehold, forvaltning af kørebaneafmærkning samt areal- og mængdeopgørelser og leveres i GeoPackage-format til indlæsning i ordregivers GIS-miljø. Kontrakten omfatter en pilotdataleverance, en tilretningspulje på op til 600 timer, komplet dataleverance 2027 og komplet dataleverance 2028 samt optioner på komplet dataleverance 2029 og komplet dataleverance 2030. Pilotdataleverancen omfatter alene pilotområdet (et afgrænset område i Nordsjælland) med både sorte og hvide flader og leveres med samme dokumentation som en komplet dataleverance (kvalitetsrapport, metoderapport og metadata); den anvendes til at afprøve metode og datamodel, før komplet dataleverance 2027 produceres. Hver dataleverance omfatter geometri med attributter og relationer, versionering i forhold til forrige leverance samt kvalitetsrapport og metoderapport. Tidsplanen for leverancerne fremgår af udbudsmaterialet, Bilag 1 (Tidsplan). Tilretningspuljen på op til 600 timer afregnes efter medgået tid og kan i hele kontraktperioden anvendes af ordregiver til skriftlige opgavebestillinger af tilretninger, præciseringer og mindre udvidelser af data og produktionsmetode. Puljen udgør den samlede ramme for timebaserede ydelser under kontrakten. Puljen er ikke et garanteret aftræk og er ikke en option, men en ramme, der indgår i kontraktens anslåede værdi."
+  },
+  {
+   "label": "Estimated value",
+   "text": "2,550,000 DKK"
+  },
+  {
+   "label": "Duration",
+   "text": "2 year(s)"
+  },
+  {
+   "label": "Options",
+   "text": "Kontrakten kan forlænges til og med den 31. december 2029 og igen til den 31. december 2030 ved udnyttelse af de to optioner hhv. komplet dataleverance 2029 og komplet dataleverance 2030 (12 eller 24 måneder, i alt højst 24 måneder). Fornyelse sker alene ved udnyttelse af optionerne, jf. pkt. 5.1.1."
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-26 12:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Danish, English"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Nettoomsætning for det seneste disponible regnskabsår med afsluttet årsregnskab skal være mindst 2.000.000 kr. ekskl. moms."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Tilbudsgiver skal have mindst 2 (to) referencer inden for de seneste 3 (tre) år regnet fra tilbudsfristen på maskinel/automatiseret udledning og klassifikation af geografiske objekter (fx vej- eller arealobjekter) fra billed- eller fjernmålingsdata (fx ortofoto, skråfoto, punktskyer, gadebilleder) med levering i GIS-format.  Ved maskinel/automatiseret forstås, at objektdannelse og klassifikation overvejende er sket ved automatiseret behandling af billed- eller fjernmålingsdata; manuel kvalitetssikring og efterbehandling udelukker ikke referencen.  En reference kan være afsluttet eller igangværende, når den del af leverancen, der dokumenterer kravet, er leveret inden for perioden.  Der ønskes højst 5 (fem) referencer i alt; afleveres flere end 5 (fem) referencer, ser ordregiver alene på de 5 (fem) første. Ved tilbud fra konsortier (sammenslutninger) kan minimumskravet opfyldes af virksomhederne i forening.  Referencerne anvendes alene til vurdering af egnethed og indgår ikke i tilbudsevalueringen."
+  },
+  {
+   "label": "Award criterion",
+   "text": "A) Pris. B) Kvalitet – Leverandørens metode og kompetencer."
+  }
+ ]
+}

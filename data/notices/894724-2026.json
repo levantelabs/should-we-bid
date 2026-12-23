@@ -1,0 +1,62 @@
+{
+ "id": "894724-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/894724-2026",
+ "language": "French",
+ "country": "BEL",
+ "buyer": "INASTI",
+ "title": "Splunk",
+ "published": "2026-12-23",
+ "deadline": "2027-01-21",
+ "cpv": [
+  "72317000"
+ ],
+ "value": null,
+ "currency": null,
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Splunk"
+  },
+  {
+   "label": "Buyer",
+   "text": "INASTI (BEL)"
+  },
+  {
+   "label": "Description",
+   "text": "L’INASTI utilise une plateforme Splunk gérée, fournie sous forme de service. Cette plateforme assure le stockage et la consultation des journaux de confidentialité et de sécurité (logs) des applications métier permettant à l’INASTI d’exécuter ses missions légales dans le cadre du statut social des travailleurs indépendants : calcul des pensions, examen de l’assujettissement et perception des cotisations sociales. Les logs proviennent d’environ 26 sources de données. Des applications Splunk développées sur mesure permettent de les traiter afin de faciliter les recherches. Les prestations comprennent notamment l’intégration et la validation des données, la collecte des exigences ainsi que le développement et la maintenance de tableaux de bord. L’INASTI est tenu de conserver un historique de 10 ans. L’adjudicataire garantit qu’aucun log ne sera perdu lors de la reprise et de la conservation des données et que ceux-ci resteront consultables pendant une période de 10 ans. Un contrôle mensuel du bon fonctionnement de la plateforme fait partie intégrante du service."
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-21 10:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "French, Dutch"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Une déclaration concernant le chiffre d'affaires global de l'entreprise et le chiffre d'affaires du domaine d'activités faisant l'objet du marché, portant sur les trois derniers exercices disponibles en fonction de la date de création de l'entreprise ou du début d'activités de l'opérateur économique, dans la mesure où les informations sur ces chiffres d'affaires sont disponibles. Niveau(x) minimal(aux): Un chiffre d’affaires annuel d’au moins 250 000 EUR au cours de l’un des trois derniers exercices comptables."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Une liste des principaux services prestés au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé. Niveau(x) minimal(aux): Au moins deux prestations de services managés basés sur Splunk (hébergement, gestion et surveillance de la plateforme) réalisées au cours des trois dernières années, chacune d'une valeur annuelle minimale de 50 000 EUR hors TVA"
+  },
+  {
+   "label": "Selection criterion",
+   "text": "Un certificat valable ISO/IEC 27001, ou une déclaration ou des preuves en matière de mesures équivalentes de garantie de la qualité. Niveau(x) minimal(aux): Certificat ISO/IEC 27001, ou équivalent, couvrant le service proposé ainsi que son hébergement."
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "* Le DUME, par lequel l'opérateur économique déclare qu’il ne se trouve pas dans une des situations d’exclusion visées aux articles 67 à 69 de la loi du 17 juin 2016. L’article 70 de la loi du 17 juin 2016 relative aux marchés publics s’applique. Pour les motifs d’exclusion visés à l’article 67 de la loi, le candidat ou soumissionnaire signale d’initiative s’il a pris les mesures correctrices visées au paragraphe 1er de l'article 70 au début de la procédure. * Le DUME doit être complété entièrement par le(s) sous-traitant(s) et contenir toute l'information relative au sous-traitant concerné."
+  },
+  {
+   "label": "Award criterion",
+   "text": "Prix [weight 70]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Qualité [weight 30]"
+  }
+ ]
+}

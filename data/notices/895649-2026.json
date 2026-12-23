@@ -1,0 +1,79 @@
+{
+ "id": "895649-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/895649-2026",
+ "language": "Spanish",
+ "country": "ESP",
+ "buyer": "Consejería Insular de Presidencia, Administración y Servicio Público, Planificación Territorial y Patrimonio Histórico del Cabildo Insular de Tenerife",
+ "title": "Servicio de Implantación, Migración, Integración, Licenciamiento, Alojamiento, Soporte y Evolución de una plataforma SaaS de gestión de cita previa, turnos y atención ciudadana para el Cabildo Insular de Tenerife.",
+ "published": "2026-12-23",
+ "deadline": "2027-01-25",
+ "cpv": [
+  "72222300",
+  "72267100"
+ ],
+ "value": 296282.4,
+ "currency": "EUR",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Servicio de Implantación, Migración, Integración, Licenciamiento, Alojamiento, Soporte y Evolución de una plataforma SaaS de gestión de cita previa, turnos y atención ciudadana para el Cabildo Insular de Tenerife."
+  },
+  {
+   "label": "Buyer",
+   "text": "Consejería Insular de Presidencia, Administración y Servicio Público, Planificación Territorial y Patrimonio Histórico del Cabildo Insular de Tenerife (ESP)"
+  },
+  {
+   "label": "Description",
+   "text": "El objeto comprende una prestación integral y unitaria, con responsabilidad de extremo a extremo de la adjudicataria, que incluirá como mínimo: - Análisis de requisitos, procesos, datos, integraciones, seguridad, accesibilidad y organización. -Configuración, parametrización y personalización de la plataforma conforme al PPT. - Migración de la solución actualmente utilizada, incluyendo citas futuras, históricos, catálogos, oficinas, trámites, agendas, usuarios y configuraciones que determine el Cabildo. - Integración con identidad corporativa, correo, sede y web institucionales, CRM de Atención Ciudadana 360, Microsoft Fabric, Power BI, Data Lake y demás sistemas previstos. - Licenciamiento completo para las oficinas, puestos, usuarios, módulos, API, cuadros de mando y margen de crecimiento incluidos. - Alojamiento SaaS, operación, monitorización, copias de seguridad, continuidad y disponibilidad del servicio. - Mantenimiento preventivo, correctivo y adaptativo, actualización de versiones y compatibilidad tecnológica. - Soporte funcional y técnico, gestión de incidencias y solicitudes, formación y acompañamiento al arranque. - Construcción y puesta en producción de los cuadros de mando e indicadores mínimos obligatorios. - Prestación de horas adicionales sin coste ofertadas como mejora para nuevas evoluciones, cuadros e indicadores no incluidos en el alcance mínimo. - Reversibilidad, devolución de datos, configuraciones y documentación al finalizar el contrato."
+  },
+  {
+   "label": "Estimated value",
+   "text": "296,282.40 EUR"
+  },
+  {
+   "label": "Duration",
+   "text": "2 year(s)"
+  },
+  {
+   "label": "Renewal",
+   "text": "prórrogas de 1 año cada una"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-25 23:59"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Spanish"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Cifra anual de negocio"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Trabajos realizados"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Bolsa de horas adicionales . [weight 15]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Módulo de finalizadores de atención. [weight 5]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Precio. [weight 30]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Precio Unitario de tótem adicional. [weight 5]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Solución técnica y funcional. [weight 45]"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "892166-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/892166-2026",
+ "language": "English",
+ "country": "NOR",
+ "buyer": "Oslo Nye Teater AS",
+ "title": "Ticketing system for Oslo Nye Teater",
+ "published": "2026-12-22",
+ "deadline": "2027-02-05",
+ "cpv": [
+  "72416000",
+  "48481000",
+  "72263000",
+  "63512000"
+ ],
+ "value": 3500000.0,
+ "currency": "NOK",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Ticketing system for Oslo Nye Teater"
+  },
+  {
+   "label": "Buyer",
+   "text": "Oslo Nye Teater AS (NOR)"
+  },
+  {
+   "label": "Description",
+   "text": "The purpose of the procurement is to enter into a contract with one professional economic operator for the delivery of both the technical solution and the operation of a cloud-based system for ticket sales, as well as the collection, analysis and strategic use of customer data (CRM solution). Oslo Nye Teater is one of Norway's largest theatres. The theatre has four stages at two locations in central Oslo: Hovedscenen (717 seats), Centralteatret (360 seats), Teaterkjelleren (100 seats) and Cafescenen (60 seats). Oslo Nye Teater offers a broad repertoire for children, young people and adults, from newly written drama and musical theatre to classics and family performances. The theatre is wholly owned by Oslo kommune and receives public funding from Oslo kommune for its activities. Oslo Nye Teater currently uses Ticketmaster as its ticketing system provider. The theatre currently sells about 80,000 tickets annually. Oslo Nye Teater aims to increase audience attendance and ticket sales during the contract period. Oslo Nye Teater needs a modern, forward-looking and user-friendly solution that supports efficient ticket sales, audience development, customer insight and targeted communication. The solution shall help strengthen the theatre's work on developing and increasing audience attendance, while also facilitating efficient internal work processes in the organisation. Oslo Nye Teater is seeking an innovative and competent partner that can offer a modern and flexible ticketing system adapted to a continuously evolving cultural market. The user experience will be central, both for the theatre's audience and for the employees who will use the solution in their daily work. The ticketing system shall have integrated CRM functions, or be capable of being integrated easily and cost-effectively with other systems and functions that the theatre uses or wishes to adopt at any given time. The solution shall be in operation by the end of the current contract period, cf. the delivery deadline in Annex 3 of the contract. Further requirements for implementation and progress are set out in the contract and the award criteria. The delivery is divided into two stages: * Stage 1: Delivery and implementation of the technical solution, up to the delivery date (approved delivery under SSA-L clause 3.3). * Stage 2: Operation, maintenance and further development of the solution during the contract period from the delivery date. The contract will be based on the Norwegian State's standard agreement for ongoing service procurement (SSA-L) with the adaptations and annexes set out in the procurement documents. The contract period for stage 2 (operation) is five years from the delivery date, with an option for renewal for a further one year + one year. Oslo Nye Teater has assessed that the exemption in section 5b, third paragraph, of the Public Procurement Act applies, because by its nature the procurement has an insignificant climate footprint and an insignificant environmental impact. The procurement concerns a ticketing system delivered as a cloud service, with set-up, training, operation and user support. The delivery takes place digitally, with little or no travel and without the use of paper or other consumables. The direct climate footprint is therefore assumed to be modest. In the supply chain, a climate footprint and environmental impact may arise from energy use in the data centres that operate the solution. However, the economic operator's influence over this energy consumption is very limited, and giving weight to it or setting requirements for it would therefore have no real effect. On this basis, no climate and environmental requirements have been set in the requirements specification, and climate and environment have not been used as an award criterion."
+  },
+  {
+   "label": "Estimated value",
+   "text": "3,500,000 NOK"
+  },
+  {
+   "label": "Duration",
+   "text": "60 month(s)"
+  },
+  {
+   "label": "Renewal",
+   "text": "12 + 12 months. The contracting authority may extend the five-year contract period by two times 12 months (1 + 1 years)."
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-02-05 15:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Norwegian, Swedish, Danish"
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "The economic operator must be registered in a register of business enterprises, professional register or trade register in the state where the economic operator is established. Documentation requirements: Norwegian companies: Certificate of registration (Firmaattest). Foreign companies: Documentation that the company is registered in a register of business enterprises, professional register or trade register in the state where the economic operator is established."
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "The economic operator must have sufficient economic and financial standing to perform the contract. Documentation requirements: The economic operator's two most recent annual accounts, including notes and the annual report if one is prepared. If the economic operator has a valid reason for not submitting the documentation requested by the contracting authority, the economic operator may document its economic and financial standing by submitting other documentation that the contracting authority considers suitable."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "The economic operator must have experience from similar deliveries. Similar deliveries means delivery of a ticketing system as a cloud service to cultural or event businesses with the sale of numbered seats. Documentation requirements: A description of the economic operator's up to three most relevant assignments during the last three years. The description must contain information about the value of the assignment, the time and the contracting authority (name, telephone number and email address). It is the economic operator's responsibility to document the relevance of the assignments through the description. The economic operator may document experience by referring to the competence of personnel that the economic operator has at its disposal and can use in the assignment, even if the experience was gained through work for another economic operator."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "If the economic operator relies on subcontractors to document fulfilment of the requirements for technical and professional ability, the economic operator shall, in addition to documentation that the selection criteria are met, submit a commitment declaration or other documentation from the subcontractor showing that the economic operator has the necessary resources at its disposal for performance of the contract. Documentation requirements: Documentation that the selection criteria are met Commitment declaration or other documentation from the subcontractor showing that the economic operator has the necessary resources at its disposal for performance of the contract. Please note that entities on which the economic operator relies shall submit their own separate, signed self-declaration forms (ESPD)."
+  },
+  {
+   "label": "Contract condition",
+   "text": "N/A"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Price [weight 30]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Performance and implementation [weight 15]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Quality and user-friendliness [weight 55]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "The procurement concerns a ticketing system delivered as a cloud service, including set-up, training, operation and user support. The delivery is digital, with little or no travel and without paper or other consumables, so the climate footprint and environmental impact are insignificant. Energy use in the data centres may cause a certain footprint in the supply chain, but the economic operator's influence over it is very limited. Climate and environmental requirements are therefore not set in the requirements specification, and climate and environment are not used as an award criterion, cf. section 5b, third paragraph of the Public Procurement Act. [weight 0]"
+  }
+ ]
+}

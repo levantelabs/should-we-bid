@@ -1,0 +1,74 @@
+{
+ "id": "898050-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/898050-2026",
+ "language": "Spanish",
+ "country": "ESP",
+ "buyer": "Xunta de Goberno do Concello de Santiago de Compostela",
+ "title": "Servicio de soporte y mantenimiento integral de los portales y aplicaciones web del Ayuntamiento de Santiago",
+ "published": "2026-12-23",
+ "deadline": "2027-01-25",
+ "cpv": [
+  "72413000"
+ ],
+ "value": 335923.2,
+ "currency": "EUR",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Servicio de soporte y mantenimiento integral de los portales y aplicaciones web del Ayuntamiento de Santiago"
+  },
+  {
+   "label": "Buyer",
+   "text": "Xunta de Goberno do Concello de Santiago de Compostela (ESP)"
+  },
+  {
+   "label": "Description",
+   "text": "Este contrato tiene por objeto la realización de un servicio de soporte mantenimiento integral y mejora de los portales y aplicaciones web del Ayuntamiento, tanto a nivel de aplicaciones como de infraestructura. Las prestaciones objeto de este contrato se desarrollarán de acuerdo con el establecido en el PPT y en este PCAP."
+  },
+  {
+   "label": "Estimated value",
+   "text": "335,923.20 EUR"
+  },
+  {
+   "label": "Duration",
+   "text": "2 year(s)"
+  },
+  {
+   "label": "Renewal",
+   "text": "Ver aparatado 10 del cuadro de características del PCAP"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-25 23:59"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Spanish"
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Cifra anual de negocio"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Certificados de control de calidad expedidos por los institutos o servicios oficiales"
+  },
+  {
+   "label": "Contract condition",
+   "text": "Ver apartado 18 del cuadro de características del PCAP."
+  },
+  {
+   "label": "Award criterion",
+   "text": "A) Oferta económica.. [weight 40]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "B) Reducción de los plazos de resolución de incidencias . [weight 10]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Proposta técnica. [weight 50]"
+  }
+ ]
+}

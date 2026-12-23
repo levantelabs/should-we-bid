@@ -1,0 +1,98 @@
+{
+ "id": "894821-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/894821-2026",
+ "language": "German",
+ "country": "DEU",
+ "buyer": "Landesbetrieb Information und Technik NRW",
+ "title": "Wartung, Support sowie Weiterentwicklung einer bestehenden Jitsi-Umgebung einschließlich des dazugehörigen Managementsystems",
+ "published": "2026-12-23",
+ "deadline": "2027-01-20",
+ "cpv": [
+  "72000000"
+ ],
+ "value": null,
+ "currency": null,
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Wartung, Support sowie Weiterentwicklung einer bestehenden Jitsi-Umgebung einschließlich des dazugehörigen Managementsystems"
+  },
+  {
+   "label": "Buyer",
+   "text": "Landesbetrieb Information und Technik NRW (DEU)"
+  },
+  {
+   "label": "Description",
+   "text": "Wartung, Support und Weiterentwicklung einer bestehenden Jitsi-Umgebung"
+  },
+  {
+   "label": "Note",
+   "text": "#Bekanntmachungs-ID: CXS7YYJDY4LTPAVV# Der Rahmenvertrag endet beim Erreichen der Höchstgrenze von 3.600.000 EUR, ohne dass es einer Kündigung bedarf."
+  },
+  {
+   "label": "Description",
+   "text": "Der Auftragnehmer übernimmt auf Abruf Dienstleistungen zur Wartung, zum Support und zur Weiterentwicklung der bestehenden Jitsi-Umgebung des Auftraggebers einschließlich des vorgelagerten Managementsystems."
+  },
+  {
+   "label": "Duration",
+   "text": "48 month(s)"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-20 12:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "German"
+  },
+  {
+   "label": "Framework agreement",
+   "text": "fa-wo-rc"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Anforderungskatalog (B1) inkl. der geforderten Dokumente (Mit dem Angebot; Mittels Eigenerklärung):"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Angaben zu Referenzen (A2) (Mit dem Angebot; Mittels Eigenerklärung):"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Angaben zu Mitarbeitern (A3) (Mit dem Angebot; Mittels Eigenerklärung):"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Erfahrung - Der Bieter muss seit mindestens drei Jahren Dienstleistungen im Bereich Betrieb, Wartung, Support oder Weiterentwicklung von Open-Source-Kommunikations-, Videokonferenz-, WebRTC-, SIP- oder UCC-Umgebungen erbringen. Der Bieter muss über Erfahrung im Betrieb von Open-Source-Kommunikationsplattformen im öffentlichen Sektor (Bund, Land, Kommune) oder einem regulierten/sicherheitskritischen Umfeld verfügen."
+  },
+  {
+   "label": "Selection criterion",
+   "text": "Sicherheit und Datenschutz - Bei der Leistungserbringung muss der Bieter Vertraulichkeit, Integrität und Verfügbarkeit zum Schutz von Daten und Systemen sicherstellen. Ein entsprechendes Sicherheits- und Datenschutzkonzept ist vorzulegen."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Unternehmenszertifizierung - Besitzt der Bieter eine gültige Unternehmenszertifizierung nach ISO/IEC 27001 oder eine anerkannte gleichwertige Alternative ? Bei Angebotsabgabe ist der Nachweis mittels Eigenerklärung des Bieters ausreichend. In der zeitlich nachgelagerten Eignungsprüfung kann die Vorlage eines Nachweises jedoch verlangt werden."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Sprachkenntnis - Der Bieter muss deutschsprachigen Support in Wort und Schrift leisten können."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Referenzen - Der Auftragnehmer hat Erfahrungen mit mindestens zwei wesentlichen, in den letzten drei Jahren erbrachten und mit dem Gegenstand der Ausschreibung vergleichbare Leistungen nachzuweisen. Der Auftragnehmer muss im Rahmen der Bietereignung mindestens zwei Referenzprojekte nennen, welche jede für sich betrachtet, die nachfolgenden Anforderungen erfüllen muss. Fol-gende Leistungen (sind kumulativ zu betrachten) werden mit dem Gegenstand der Ausschrei-bung als vergleichbar anerkannt: - Support, Wartung und Weiterentwicklung einer Jitsi-Umgebung im öffentlichen Sektor (Bund, Länder, Kommune) oder einem vergleich-baren regulierten/sicherheitskritischen Umfeld - Produktiver Betrieb einer Jitsi-Umgebung oder einer vergleichbaren Open-Source-Kommunikationsplattform mit: o 2.000 (Mindestwert) gleichzeitigen Nutzern o Konferenzen mit bis zu 100 Teilnehmenden o seit (1) einem Jahr (Mindestwert) produktiv o mindestens (3) drei Standorte - Integration der an die Jitsi-Umgebung angrenzenden Systeme, be-stehend aus zentral betriebenen Keycloak/IAM-, Microsoft- und Cisco-Komponenten Eine produktiv betriebene BigBlueButton-Umgebung kann grundsätzlich als vergleichbare Open-Source-Kommunikationsplattform hinsichtlich des zweiten Aufzählungspunktes aner-kannt werden. Die Anerkennung solch einer Referenz setzt jedoch voraus, dass die festgeleg-ten Anforderungen an Leistungsumfang und Betriebsgröße erfüllt werden. Die ausdrücklich geforderten Erfahrungen im Support, Wartung und Weiterentwicklung einer Jitsi-Umgebung sowie bei der Integration angrenzender Systeme, bleiben hiervon aber unberührt. D.h., eine ausschließlich auf BigBlueButton bezogene Referenz, welche die weiteren Anforderungen nicht erfüllt, kann nicht als vergleichbar anerkannt werden."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Mitarbeiterqualifikation - Der Bieter muss mindestens zwei für die Leistungserbringung vorgesehene Mitarbeiter nachweisen, welche die deutsche Sprache in Wort und Schrift sicher beherrschen. Englischkenntnisse müssen mindestens für technische Dokumentation und Fehleranalyse vorhanden sein. Mindestens einer der vorgesehenen Mitarbeiter muss praktische Erfahrung mit Jitsi Meet, Jitsi Videobridge, Jicofo, Prosody oder vergleichbaren WebRTC-Komponenten besitzen. Die Qualifikation ist durch ein geeignetes Kompetenzprofil nachzuweisen. Praktische Erfahrung mit SIP-Telefonie-Komponenten, insbesondere Asterisk, Jigasi oder vergleichbaren Lösungen, ist von mindestens einem der vorgesehenen Mitarbeiter nachzuweisen. Mindestens einer der vorgesehenen Mitarbeiter muss praktische Erfahrung mit Linux und containerisiertem Betrieb, insbesondere Podman oder vergleichbaren Containertechnologien, besitzen. Die Qualifikation ist durch ein geeignetes Kompetenzprofil nachzuweisen."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Service und Support - Der Bieter muss die in \"Anlage 1 Leistungsbeschreibung\" aufgeführten Leistungen nach Ablauf der geforderten Zeiträume von vier bzw. acht Wochen vollumfänglich erbringen können. Der Auftraggeber muss einen Zugang zum Support-System des Auftragnehmers mit der Möglichkeit des kostenlosen Downloads von technischen Dokumentationen, sowie der Erstellung und Nachverfolgung von Problem-Tickets bekommen. Der Bieter muss einen dokumentierten Supportprozess für Incident-, Problem-, Change- und Releasemanagement vorweisen. Insbesondere Priorisierung nach Kritikalität, Reaktionszeiten je Störungsklasse sowie Eskalationswege mit Rollen und Erreichbarkeit sind dabei aufzuzeigen."
+  },
+  {
+   "label": "Contract condition",
+   "text": "Keine"
+  }
+ ]
+}

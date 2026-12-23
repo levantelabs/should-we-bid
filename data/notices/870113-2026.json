@@ -1,0 +1,94 @@
+{
+ "id": "870113-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/870113-2026",
+ "language": "Slovak",
+ "country": "SVK",
+ "buyer": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky",
+ "title": "INFORMAČNÝ SYSTÉM SPRÍSTUPŇOVANIA ÚZEMNOPLÁNOVACEJ DOKUMENTÁCIE A PODKLADOV (IS SUDAP)",
+ "published": "2026-12-15",
+ "deadline": "2027-02-01",
+ "cpv": [
+  "72000000",
+  "72212000",
+  "72263000",
+  "72267100",
+  "48000000"
+ ],
+ "value": 4874619.99,
+ "currency": "EUR",
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "INFORMAČNÝ SYSTÉM SPRÍSTUPŇOVANIA ÚZEMNOPLÁNOVACEJ DOKUMENTÁCIE A PODKLADOV (IS SUDAP)"
+  },
+  {
+   "label": "Buyer",
+   "text": "Úrad pre územné plánovanie a výstavbu Slovenskej republiky (SVK)"
+  },
+  {
+   "label": "Description",
+   "text": "Predmetom zákazky je vytvorenie, dodanie a implementácia Informačného systému sprístupňovania územnoplánovacej dokumentácie a podkladov (IS SUDaP) ako centrálnej dátovo-publikačnej vrstvy pre územnoplánovaciu dokumentáciu (ÚPD) a územnoplánovacie podklady (ÚPP), pozostávajúceho z modulov Validátor, ETL, Úložisko dát ÚPD a ÚPP, Register ÚPD a ÚPP, Metainformačný systém, Mapový komponent, Správa používateľov IS SUDaP, Prezentačný modul a Výdajný modul, vrátane dodania potrebných licencií, migrácie a transformácie dát, dokumentácie, školení a postimplementačnej podpory podľa Zmluvy o dielo. Súčasťou predmetu zákazky je aj poskytovanie služieb podpory prevádzky a údržby IS SUDaP a služieb rozvoja v predpokladanom rozsahu 1 225 človekodní podľa SLA Zmluvy. Dodanie hardvéru nie je predmetom zákazky. S úspešným uchádzačom sa uzavrie Zmluva o dielo a SLA Zmluva. Podrobné vymedzenie predmetu zákazky je uvedené v súťažných podkladoch."
+  },
+  {
+   "label": "Note",
+   "text": "Zákazka sa zadáva postupom zadávania nadlimitných zákaziek verejnou súťažou podľa § 66 zákona č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „ZVO“) s uplatnením postupu podľa § 66 ods. 7 písm. b) ZVO (superreverzný postup). Verejné obstarávanie sa realizuje prostredníctvom IS EVO a komunikácia so záujemcami a uchádzačmi sa uskutočňuje výlučne prostredníctvom IS EVO. Verejné obstarávanie v mene verejného obstarávateľa procesne a administratívne zabezpečuje spoločnosť RUŽIČKA AND PARTNERS s.r.o., so sídlom Vysoká 2/B, 811 06 Bratislava, IČO 36 863 360. Uchádzač môže predbežne nahradiť doklady na preukázanie splnenia podmienok účasti jednotným európskym dokumentom podľa § 39 ZVO. Predmet zákazky sa nedelí na časti. Dôvody nerozdelenia zákazky na časti sú uvedené v bode 4 časti A.1 súťažných podkladov."
+  },
+  {
+   "label": "Estimated value",
+   "text": "4,874,619.99 EUR"
+  },
+  {
+   "label": "Note",
+   "text": "S úspešným uchádzačom sa uzavrie Zmluva o dielo a SLA Zmluva. Úspešný uchádzač je povinný vykonať Dielo podľa Zmluvy o dielo do 24 mesiacov odo dňa nadobudnutia účinnosti Zmluvy o dielo. SLA Zmluva sa uzatvára na dobu určitú 55 mesiacov odo dňa nadobudnutia jej účinnosti. Účinnosť SLA Zmluvy nastane dňom nasledujúcim po dni podpisu akceptačného protokolu podľa Zmluvy o dielo, ktorým sa akceptuje produkčné spustenie prvého modulu IS SUDaP a ukončenie jeho postimplementačnej podpory. Uvedená dĺžka trvania 72 mesiacov je predpokladaná a vychádza z časového harmonogramu podľa Prílohy č. 2 Zmluvy o dielo. Služby rozvoja sa budú poskytovať na základe objednávok verejného obstarávateľa v predpokladanom rozsahu 1 225 človekodní počas trvania SLA Zmluvy. Predmet zákazky bude financovaný zo štátneho rozpočtu, z rozpočtových prostriedkov verejného obstarávateľa. Verejný obstarávateľ neposkytuje preddavky ani zálohové platby."
+  },
+  {
+   "label": "Duration",
+   "text": "72 month(s)"
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-02-01 10:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "Slovak, Czech"
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "Verejného obstarávania sa môže zúčastniť len ten, kto spĺňa podmienky účasti týkajúce sa osobného postavenia podľa § 32 ods. 1 písm. a) až f) ZVO. Uchádzač ich preukazuje dokladmi podľa § 32 ods. 2 ZVO, zápisom v zozname hospodárskych subjektov vedeným Úradom pre verejné obstarávanie alebo rovnocenným zápisom alebo potvrdením o zápise vydaným príslušným orgánom iného členského štátu, prípadne predbežne jednotným európskym dokumentom. Podmienku podľa § 32 ods. 1 písm. e) ZVO preukazuje uchádzač oprávnením poskytovať služby zodpovedajúce predmetu zákazky (služby informačných technológií). Uchádzač so sídlom v Slovenskej republike, ktorého oprávnenie je zapísané vo verejne prístupnom registri, doklad nepredkladá. Podrobnosti sú uvedené v bode 2 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Uchádzač preukáže finančné a ekonomické postavenie podľa § 33 ods. 1 písm. d) ZVO prehľadom o celkovom obrate za posledné tri hospodárske roky, za ktoré sú dostupné v závislosti od vzniku alebo začatia prevádzkovania činnosti. Minimálnou požadovanou úrovňou je celkový obrat uchádzača za posledné tri hospodárske roky (resp. za roky, za ktoré je dostupný) v súhrnnej výške najmenej 4 000 000 EUR. Prehľad uchádzač podloží údajmi z výkazu ziskov a strát alebo výkazu o príjmoch a výdavkoch za príslušné hospodárske roky. Ak sú účtovné závierky uchádzača uložené vo verejnej časti registra účtovných závierok, uchádzač ich nepredkladá a v prehľade uvedie, kde sú dostupné. Uchádzač, ktorým je skupina dodávateľov, preukazuje splnenie tejto podmienky účasti spoločne. Podrobnosti sú uvedené v bodoch 3.1 až 3.5 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Uchádzač preukáže finančné a ekonomické postavenie podľa § 33 ods. 1 písm. c) ZVO údajmi zo súvahy alebo z výkazu o majetku a záväzkoch za posledné tri hospodárske roky, za ktoré sú dostupné v závislosti od vzniku alebo začatia prevádzkovania činnosti. Minimálnou požadovanou úrovňou je aritmetický priemer hodnôt ukazovateľa likvidity 3. stupňa (bežná likvidita) za posledné tri hospodárske roky (resp. za roky, za ktoré je ukazovateľ dostupný) najmenej 1,0. Ukazovateľ likvidity 3. stupňa sa vypočíta ako podiel obežného majetku a súčtu krátkodobých záväzkov, krátkodobých finančných výpomocí a bežných bankových úverov. Uchádzač predloží prehľad o hodnote ukazovateľa za jednotlivé hospodárske roky a o ich aritmetickom priemere podložený údajmi zo súvahy alebo z výkazu o majetku a záväzkoch. Uchádzač, ktorým je skupina dodávateľov, môže splnenie tejto podmienky účasti preukázať aj jediným členom skupiny. Podrobnosti sú uvedené v bodoch 3.6 až 3.11 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Uchádzač preukáže technickú spôsobilosť alebo odbornú spôsobilosť podľa § 34 ods. 1 písm. a) ZVO zoznamom poskytnutých služieb za predchádzajúce tri roky od vyhlásenia verejného obstarávania (rozhodné obdobie) s uvedením cien, lehôt poskytnutia a odberateľov, doloženým referenciami alebo dôkazmi o plnení. Minimálnou požadovanou úrovňou je poskytnutie služieb rovnakého alebo obdobného charakteru ako predmet zákazky (implementácia informačného systému GIS alebo služby prevádzky alebo rozvoja informačného systému GIS) v rozhodnom období na základe jednej alebo viacerých zmlúv v súhrnnej hodnote najmenej 4 000 000 EUR bez DPH. Zároveň uchádzač preukáže, že v rozhodnom období poskytol plnenie aspoň podľa jednej zmluvy pre každú z týchto referencií. Referencia 1 (validácia geoúdajov) v hodnote najmenej 450 000 EUR bez DPH. Referencia 2 (webová mapová aplikácia) v hodnote najmenej 750 000 EUR bez DPH. Referencia 3 (enterprise GIS) v hodnote najmenej 2 500 000 EUR bez DPH. Referencia 4 (podpora prevádzky GIS najmenej v rozsahu 5x8 v režime SLA najmenej 36 mesiacov) v hodnote najmenej 500 000 EUR bez DPH. Obsahové požiadavky na jednotlivé referencie, pravidlá ich započítania a náležitosti zoznamu sú uvedené v bode 4.1 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Selection criterion",
+   "text": "Uchádzač preukáže technickú spôsobilosť podľa § 34 ods. 1 písm. d) a § 35 ZVO opatreniami na zabezpečenie kvality, a to certifikátom systému manažérstva kvality podľa normy STN EN ISO 9001 alebo rovnocennej normy, ktorého rozsah zahŕňa vývoj softvéru alebo poskytovanie služieb informačných technológií, a certifikátom systému manažérstva informačnej bezpečnosti podľa normy STN EN ISO/IEC 27001 alebo rovnocennej normy, ktorého rozsah zahŕňa vývoj alebo prevádzku informačných systémov, vydanými nezávislou inštitúciou akreditovanou na certifikáciu príslušného systému manažérstva. Verejný obstarávateľ uzná rovnocenný certifikát vydaný príslušným orgánom iného členského štátu a za podmienok podľa § 35 ZVO aj iné dôkazy o rovnocenných opatreniach. Ak je uchádzačom skupina dodávateľov, postačuje, ak certifikát predloží ten člen skupiny, ktorý bude vykonávať časť plnenia, na ktorú sa certifikát vzťahuje. Podrobnosti sú uvedené v bode 4.2 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Uchádzač preukáže technickú spôsobilosť alebo odbornú spôsobilosť podľa § 34 ods. 1 písm. g) ZVO údajmi o odbornej praxi a odbornej kvalifikácii deviatich kľúčových expertov, a to na pozíciách 1 projektový manažér, 2 GIS senior programátor, 3 GIS analytik, 4 GIS databázový špecialista, 5 GIS administrátor, 6 hlavný tester, 7 hlavný architekt, 8 expert pre IT aplikačnú bezpečnosť a 9 expert pre IT dohľad a prevádzku. Pri každej pozícii sa vyžaduje najmenej päť rokov odbornej praxe v príslušnej oblasti, najmenej tri profesionálne skúsenosti v príslušnej pozícii, každá v trvaní najmenej 12 mesiacov, a platný certifikát alebo certifikáty alebo rovnocenné certifikáty podľa bodu 4.4 časti B.3 Podmienky účasti súťažných podkladov. Pre každú pozíciu uchádzač určí jednu fyzickú osobu a jedna fyzická osoba nemôže zastávať viac pozícií. Uchádzač za každého kľúčového experta predloží profesijný životopis podľa Prílohy č. 11 súťažných podkladov a kópie požadovaných certifikátov. Verejný obstarávateľ v súlade s § 38 ods. 4 ZVO vyžaduje, aby úlohy kľúčových expertov na pozíciách 1, 2, 3, 5 a 7 vykonával priamo sám uchádzač alebo člen skupiny dodávateľov prostredníctvom zamestnancov v pracovnom pomere na neurčitý čas na plný alebo čiastkový pracovný úväzok. Podrobnosti sú uvedené v bodoch 4.3 a 4.4 časti B.3 Podmienky účasti súťažných podkladov."
+  },
+  {
+   "label": "Tender guarantee",
+   "text": "Verejný obstarávateľ vyžaduje zábezpeku vo výške 50 000 EUR. Zábezpeku možno poskytnúť zložením finančných prostriedkov na bankový účet verejného obstarávateľa, poskytnutím bankovej záruky za uchádzača alebo poistením záruky. Spôsob zloženia zábezpeky si vyberie uchádzač. Bankové spojenie Štátna pokladnica, IBAN SK19 8180 0000 0070 0067 7240, BIC (SWIFT) SPSRSKBA, variabilný symbol IČO uchádzača, účel platby zábezpeka VO IS SUDaP. Finančné prostriedky musia byť pripísané na účte verejného obstarávateľa najneskôr v deň uplynutia lehoty na predkladanie ponúk. Podrobnosti sú uvedené v bode 16 časti A.1 Pokyny pre záujemcov/uchádzačov súťažných podkladov."
+  },
+  {
+   "label": "Legal form",
+   "text": "Ak bude úspešným uchádzačom skupina dodávateľov, predloží v rámci súčinnosti potrebnej na uzavretie Zmlúv (ak ju nepredložila už v ponuke) zmluvu, v ktorej budú jednoznačne stanovené vzájomné práva a povinnosti členov skupiny dodávateľov, kto sa akou časťou bude podieľať na plnení zákazky, ako aj skutočnosť, že všetci členovia skupiny dodávateľov sú zaviazaní zo záväzkov voči verejnému obstarávateľovi spoločne a nerozdielne."
+  },
+  {
+   "label": "Award criterion",
+   "text": "Celková cena za predmet zákazky v EUR bez DPH: Ponuky sa vyhodnocujú na základe najnižšej ceny podľa § 44 ods. 3 písm. c) ZVO. Jediným kritériom je celková cena za predmet zákazky v EUR bez DPH uvedená v hárku „Sumarizácia“ Prílohy č. 5 súťažných podkladov (Cenová kalkulácia) ako súčet ceny za Katalóg požiadaviek, ceny licencií a softvéru tretích strán, ceny podpory prevádzky za celé obdobie podpory a ceny služieb rozvoja v predpokladanom rozsahu 1 225 človekodní. Na prvom mieste v poradí sa umiestni ponuka s najnižšou celkovou cenou. Pravidlá uplatnenia kritéria sú uvedené v časti A.2 Kritériá na vyhodnotenie ponúk a pravidlá ich uplatnenia (Príloha č. 4) súťažných podkladov."
+  }
+ ]
+}

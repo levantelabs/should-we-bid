@@ -1,0 +1,74 @@
+{
+ "id": "893579-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/893579-2026",
+ "language": "English",
+ "country": "DEU",
+ "buyer": "Common Codes GmbH",
+ "title": "Development Support",
+ "published": "2026-12-22",
+ "deadline": "2027-01-05",
+ "cpv": [
+  "72200000"
+ ],
+ "value": null,
+ "currency": null,
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Development Support"
+  },
+  {
+   "label": "Buyer",
+   "text": "Common Codes GmbH (DEU)"
+  },
+  {
+   "label": "Description",
+   "text": "COMMON CODES GmbH (Common Codes or hereinafter also \"the Client\") intends to conclude a framework agreement with up to three contractors for software development support services for Germany\"s national European Digital Identity Wallet (EUDI Wallet) and its asso-ciated EUDI Wallet ecosystem. This document describes the procedural and submission requirements for the procurement procedure. The EUDI Wallet is an initiative of the European Commission that will provide EU citizens, residents and businesses with a digital identity and a personal digital wallet. It allows them to prove their identity securely and easily when accessing digital services. The wallet app ena-bles users to securely receive, store and share digital documents and credentials, and to sign documents electronically or to seal them. For example, it is intended to make it possible to provide the documents required for opening a new bank account, enrolling at a university abroad or applying for a job. Privacy must be protected at all times; the person concerned must be able to control which data is shared and who has access to it. Regulation (EU) No 910/2014 as amended by Regulation (EU) 2024/1183 (eIDAS 2.0) enables the digital transformation of the public sector and ensures that more services are acces-sible digitally, including across borders. For businesses, it will be easier to offer online services throughout Europe, as the EUDI Wallet provides secure authentication and is available to every potential customer in the EU. Each Member State provides at least one version of the EUDI Wallet, built on the same common specifications. On behalf of the Federal Ministry for Digital Affairs and State Modernisation (BMDS), Common Codes carries out the project \"EUDI Wallet Infrastructure\" and, as part of this assignment, develops the national EUDI Wallet for Germany (d-you) and its ecosystem compo-nents. With this tender, the Client establishes a framework agreement for hands-on development support. The Client seeks specialists with proven, practical experience in the roles described in this Service Description, who support the Client in delivering specific service modules. The tender is not aimed at the delivery of a complete product by an external party. The framework contract runs for 2 years after tender conclusion. The Client may extend the Framework Agreement twice, in each case by one additional year. The estimated contract value is 3.960.000 EUR net. This amount relates to the contract term including extension op-tions. Considering a potential four-year service period, a total maximum contract value of 4.752.000 EUR applies. The contractor (whether a group of companies or a single company) must have its head office within the European Economic Area (EEA). Further information on the scope of services can be found in the service description (Part B of the tender documentation)."
+  },
+  {
+   "label": "Note",
+   "text": "#Bekanntmachungs-ID: CXP4D9L4DLK# The estimated and maximum amounts relate to the contract term including extension options (= 4 years)."
+  },
+  {
+   "label": "Duration",
+   "text": "24 month(s)"
+  },
+  {
+   "label": "Renewal",
+   "text": "The Common Codes is entitled to extend the term twice, by one (1) year on each occasion."
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-05 10:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "English"
+  },
+  {
+   "label": "Framework agreement",
+   "text": "fa-wo-rc"
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "Please use the provided form (Part A_Appendix 01_Self-declarations and evidence). Self-references are not permitted (references in which the tenderer names itself as the reference provider). My/our offer is accompanied by 1 reference from reference provider (RP) for the performance of comparable services ((a) developing a wallet solution based on the NiScy reference implementation, and/or (b) supporting a Member State in providing an EUDI wallet solution and/or (c) developing and operating an identity wallet) since 1 November 2023 (it is sufficient that the relevant services were also provided in the reference period in the specified reference project, e.g., a reference that began on 1 January 2022, and ended on 1 December 2023, would be sufficient). Each reference must be either completed or ongoing. In the case of an ongoing reference specifications of the planned/contractual project duration and information on the current status must be included. For an ongoing reference, the comparable services must have been performed for at least 3 months. The reference provider may be a public or a private client. Minimum requirements for each reference: 1. The reference provider is established in the European Economic Area (EEA); 2. The reference provider may be a public or a private client; 3. Scope of the services provided in the reference project of at least 50 person-months (1 person-month equals 20 person-days or 160 working hours); 4. Completed or ongoing references may be stated. An ongoing reference must have been running for at least 3 months, in the case of an ongoing reference specifications of the planned/contractual project duration and information on the current status must be included; 5. Only reference contracts since 01.11.2023 (it is sufficient that the comparable services in the stated reference project were also performed within the reference period; e.g. a reference that began on 01.01.2022 and ended on 01.12.2023 would be sufficient), 6. The reference must concern at least one of the following 3 areas: (a) developing a wallet solution based on the NiScy reference implementation, (b) supporting a Member State in providing an EUDI wallet solution and/or (c) developing and operating an identity wallet. A reference is not accepted if the reference provider is the bidder itself (self-reference), or if, for reference areas (b) and (c), the wallet project did not include a production-grade wallet solution, i.e. a wallet solution that has been released for live use by real end users (pilots, prototypes, proofs of concept and test-environment - only deployments do not qualify). The reference must meet the above minimum conditions; otherwise, it will not be taken into account. A bidder that does not submit a reference meeting these conditions is excluded from the procedure."
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "Please use the provided form (Part A_Appendix 01_Self-declarations and evidence). Self-declaration in which you declare either \"My/our company is registered in the commercial register or a comparable register in the country of origin. I/we undertake to submit a copy of the extract from the commercial register or equivalent proof from the respective country of origin (not older than 90 days at the time of expiry of the tender deadline) at the request of the client after expiry of the tender deadline. For foreign documents that are not written in German or English, a simple translation into German or English must be enclosed. \" or \"My/our company is not registered in the commercial register or in a comparable register of the country of origin. The reason for non-registration is as follows:\""
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "Please use the provided form (Part A_Appendix 01_Self-declarations and evidence). Self-declaration in which you declare \"My/our company declares that it holds or will take out upon award and maintain for the entire duration of the framework agreement business liability insurance with the coverage amounts specified below in the event of an order. These are listed again below. Insurance coverage shall be provided without restriction and in full for the entire duration of the order. The sum insured is available twice per annum. Damage category: Financial loss Minimum coverage: at least EUR1.0 million\""
+  },
+  {
+   "label": "Selection criterion",
+   "text": "Please use the provided form (Part A_Appendix 01_Self-declarations and evidence). Self-declaration on ISO 27001 certificate or SOC 2 Type 2 report or comparable Self-declaration in which you declare either \"Our company is certified to ISO 27001.\" or \"Our company has been audited in accordance with SOC 2 Type 2.\" or \"Our company is certified/audited to comparable certificate/audit. The comparable certificate/audit is: ..... We will upon request by the Client following the submission of a tender provide the relevant documentation in order to prove that this is comparable.\" Upon request by the Client following the submission of a tender, the relevant documentation must be provided."
+  },
+  {
+   "label": "Contract condition",
+   "text": "Compliance with the Federal Act on Compliance with Collective Agreements (BTTG)"
+  }
+ ]
+}

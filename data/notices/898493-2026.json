@@ -1,0 +1,88 @@
+{
+ "id": "898493-2026",
+ "url": "https://ted.europa.eu/en/notice/-/detail/898493-2026",
+ "language": "German",
+ "country": "DEU",
+ "buyer": "Nordseebad Carolinensiel-Harlesiel GmbH",
+ "title": "Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)",
+ "published": "2026-12-23",
+ "deadline": "2027-01-13",
+ "cpv": [
+  "72200000",
+  "72212000",
+  "72212900"
+ ],
+ "value": null,
+ "currency": null,
+ "criteria_in_notice": true,
+ "items": [
+  {
+   "label": "Title",
+   "text": "Beschaffung eines Dashboards (Power-Caro-Bl) für die Nordseebad Carolinensiel-Harlesiel GmbH (Los 1)"
+  },
+  {
+   "label": "Buyer",
+   "text": "Nordseebad Carolinensiel-Harlesiel GmbH (DEU)"
+  },
+  {
+   "label": "Description",
+   "text": "Das Nordseeheilbad Carolinensiel-Harlesiel, eine Ortschaft der Stadt Wittmund, zu dem auch der im Norden liegende Badeort Harlesiel gehört, hat sich in den letzten Jahren erfolgreich touristisch entwickelt. Für die Nordseebad Carolinensiel-Harlesiel GmbH (NSB-GmbH) ist die Digitalisierung der Destination eine der zentralen Aufgaben. In diesem Zusammenhang hat NSB-GmbH von der NBank eine Förderung für das Projekt \"Caro-Sichtbarkeit\" aus den Mitteln des Europäischen Fonds für regionale Entwicklung (EFRE) - Programmgebiet Stärker entwickelte Region (SER) bewilligt bekommen. Ziel des Projektes ist die Optimierung der digitalen Kompetenz und Prozesse der Destination unter Anwendung von Algorithmen und Künstlicher Intelligenz. Die Leistung wird in drei Losen (Los 1 \"Power Caro-Bl\", Los 2 \"Power-Caro-CRM\" und Los 3 \"Caro Meta Ebene\") ausgeschrieben. Im hier gegenständlichen Los 1 \"Power Caro Bl\" soll eine intelligente Plattform in Form eines Dashboards beschafft werden, das es der NSB-GmbH ermöglicht Daten aus verschiedenen Quellen zu sammeln, zu analysieren und sie kohärent zu visualisieren. Caro BI soll Werkzeuge zur Datenmodellierung, Datenintegration, Berichtserstellung und zur interaktiven Datenvisualisierung enthalten. Damit können Daten gesammelt, verarbeitet und für Vorhersagen und Planung verwendet werden."
+  },
+  {
+   "label": "Note",
+   "text": "#Bekanntmachungs-ID: CXP4YMGM21T# 1. Die Vergabeunterlagen (inkl. Vordrucke und Formulare) können unter der in dieser Bekanntmachung genannten Internetadresse abgerufen werden. Die Verwendung der Vordrucke und Formulare ist verbindlich. Sofern im Laufe des Vergabeverfahrens weitere Informationen oder Präzisierungen seitens der NSB-GmbH erforderlich werden sollten, werden diese Zusatzinformationen ebenfalls unter der dort genannten Internetadresse veröffentlicht. Die Bieter müssen daher regelmäßig prüfen, ob unter der dort genannten Internetadresse weitere Informationen veröffentlicht wurden. Eine Registrierung bei der Vergabeplattform erleichtert den Zugang und die Information zu den Bieterinformationen. 2. Fragen zu den Anforderungen dieser Bekanntmachung und den Vergabeunterlagen sollen umgehend, jedoch spätestens bis zum auf der Vergabeplattform hinterlegten Datum an NSB-GmbH über die Kommunikationsfunktion der Vergabeplattform gerichtet werden. Die NSB-GmbH behält sich vor, später eingehende Fragen nicht zu beantworten. 3. Angebote sind elektronisch an die in dieser Bekanntmachung benannte Stelle über die Vergabeplattform zu übermitteln. Bis zum Ablauf der Angebotsfrist sind die Angebote verschlüsselt, so dass die NSB-GmbH keinen Zugriff auf sie hat. Dem Bieter steht es jedoch frei, sein Angebot bis zum Ablauf der Frist zu bearbeiten und neu hochzuladen. 4. Fremdsprachige Bescheinigungen oder Erklärungen sind in der Regel nur zu berücksichtigen, wenn sie mit Übersetzung in die deutsche Sprache vorgelegt worden sind. Die NSB-GmbH kann Ausnahmen zulassen. Technische Dokumente und Zertifizierungen dürfen grundsätzlich in englischer Sprache vorgelegt werden. 5. Die NSB-GmbH behält sich vor, das Verfahren aus sachlichen Gründen, z. B. mangels Wirtschaftlichkeit, aufzuheben. Ersatzansprüche der Bieter sind - soweit rechtlich zulässig - ausgeschlossen. Mit dem Herunterladen der Vergabeunterlagen stimmt der Bieter dem zu. 6. Durch die Abgabe eines Angebots verpflichtet sich der Bieter, alle ihm ggf. übersandten Unterlagen vertraulich zu behandeln und den Geheimwettbewerb auch ansonsten zu wahren; dies gilt auch im Hinblick auf das jeweilige Angebot. DIe NSB-GmbH ihrerseits wird Unterlagen der Bieter nur für die Zwecke des Verfahrens verwenden."
+  },
+  {
+   "label": "Description",
+   "text": "Beschafft wird ein Business Intelligence Dashboard bzw. eine visuelle Übersichtsseite, die relevante Unternehmensdaten, Metriken und Key Performance Indikatoren (KPIs) übersichtlich und kompakt darstellt. Betrachtet werden soll eine Destination der Nordsee mit seinen Gastgebenden (den Hotels und Ferienwohnungsanbietern) und Gästen. Die Software soll Zahlen, Grafiken und gegebenenfalls Bewertungssysteme wie Ampeln oder Skalen auf einem Bildschirm zusammenfassen. Dadurch soll ein schneller Überblick über den aktuellen Status und die Performance des Gastgebenden oder einzelner Bereiche ermöglicht werden. Das Dashboard muss anpassbar gestaltet werden, verschiedene Datenquellen integrieren und sollte interaktive Funktionen (um gezielt weitere Details abzurufen oder Daten zu filtern) enthalten. Ziel ist es, komplexe Daten leicht verständlich zu präsentieren und die Entscheidungsfindung zu erleichtern. Das Dashboard muss die folgenden Anforderungen erfüllen: Allgemeine Anforderungen: - Reputationsmonitoring (Social Media Sentiment Analysis) - Bewertungsaggregator (Plattformübergreifende Auswertung) - Digitale Werbeperformance (ROI-Kalkulator für Marketingkampagnen) - Echtzeit-Datenvisualisierung Technische Anforderungen: - API-Schnittstellen zur Tourismusdatenbank (Digital-Hub-Niedersachsen) - Machine Learning-Module für Prognoseanalysen - Cloud-basierte Architektur - DSGVO-konforme Datenaggregation - Identitätsmanagement Anforderungen zur Bedienung: - Zielgruppen-/Milieuanalyse und klare Zielsetzung - Intuitive Navigation und visuelle Hierarchie - Einfache und übersichtliche Darstellung - Interaktive Elemente und Filter - Konsistenz und Wiedererkennung - Barrierefreiheit - Hilfe und Feedback"
+  },
+  {
+   "label": "Note",
+   "text": "- Die NSB-GmbH behält sich nach Auswertung der genannten Zuschlagskriterien vor, entweder dem nach diesen Kriterien erstplatzierten Bieter den Zuschlag zu erteilen oder alternativ einen Präsentationstermin der vorgesehenen Projektleitung vorzusehen und diesen Präsentationstermin bei der Wertung des Zuschlagskriteriums 3 (Qualifikation und Erfahrung der Projektleitung) zu berücksichtigen. Im Rahmen dieser Präsentation ist dann auch das Konzept vorzustellen (Zuschlagskriterium 2). - Im Falle einer Entscheidung für einen Präsentationstermin mit der vorgesehenen Projektleitung werden alle Bieter zu dem Präsentationstermin eingeladen, die nach einer ersten Anwendung der genannten Zuschlagskriterien noch eine rechnerische Chance auf die Zuschlagserteilung haben. - Die Präsentation wird, sofern die NSB-GmbH von dem Vorbehalt Gebrauch macht, sodann im Rahmen des Zuschlagskriteriums 3 (Qualifikation und Erfahrung der Projektleitung) gewertet und fließt damit in die Gesamtwertung ein. Wird kein Präsentationstermin vorgesehen, so erhalten alle Bieter für das Zuschlagskriterium 3 die anhand der schriftlichen Vorstellung ermittelte Punktzahl."
+  },
+  {
+   "label": "Duration",
+   "text": "36 month(s)"
+  },
+  {
+   "label": "Renewal",
+   "text": "Die Laufzeit verlängert sich nach Ablauf der Mindestvertragsdauer zweimalig um jeweils 12 Monate, wenn der Auftraggeber nicht mit einer Frist von drei (3) Monaten zum Ablauf der jeweiligen Laufzeit kündigt. Die Laufzeit endet somit spätestens nach 60 Monaten automatisch."
+  },
+  {
+   "label": "Deadline for tenders",
+   "text": "2027-01-13 12:00"
+  },
+  {
+   "label": "Languages accepted in tenders",
+   "text": "German"
+  },
+  {
+   "label": "Selection criterion (suitability)",
+   "text": "Nachfolgend sind die Erklärungen und Nachweise genannt, die der Bieter seinem Angebot für den Nachweis der Eignung beizufügen hat. Hierzu hat er die von der NSB-GmbH über die Vergabeplattform bereitgestellten Vordrucke und Formulare (Angebotsunterlagen) zu verwenden. Eingereichte Nachweise müssen noch gültig sein; soweit Anforderungen an die Aktualität gestellt werden, bezieht sich der Zeitpunkt auf den Tag der Veröffentlichung dieser Bekanntmachung. Mit ihrem Angebot haben die Bieter folgende Dokumente bzw. Unterlagen vorzulegen: PL1. Eigenerklärung zum Nichtvorliegen von Ausschlussgründen gemäß §§ 123, 124 GWB. Ein Formblatt ist in den Angebotsunterlagen enthalten. PL2. Eigenerklärung zum Unternehmen mit Firma, Rechtsform, Sitz, Gegenstand, Geschäftsleitung des Unternehmens, Unternehmensstruktur (z. B. Muttergesellschaften, Konzernzugehörigkeit, Niederlassungen, Organigramm), mit Darstellung der Gesellschafts- und Kapitalverhältnisse des Bieters, ggf. zur zuständigen Niederlassung, zur Größe des Unternehmens sowie zur Nationalität des wirtschaftlichen Eigentümers. Ein Formblatt ist in den Angebotsunterlagen enthalten. PL3. Eigenerklärung zur Einhaltung der datenschutzrechtlichen Anforderung der Ausschreibung. Ein Formblatt ist in den Angebotsunterlagen enthalten. PL4. Eigenerklärung zum 5. EU-Sanktionspaket (\"RUS-Sanktionen\"). Ein Formblatt ist in den Angebotsunterlagen enthalten. Im Fall von Bietergemeinschaften gelten die hier aufgeführten Eignungsanforderungen entsprechend für jedes einzelne Mitglied der Bietergemeinschaft. Kann ein Bieter aus einem stichhaltigen Grund einen geforderten Nachweis nicht beibringen, so kann er seine Leistungsfähigkeit durch Vorlage anderer geeigneter Belege nachweisen."
+  },
+  {
+   "label": "Selection criterion (economic and financial)",
+   "text": "WL. Eigenerklärung über den jährlichen Gesamtumsatz (nach den Regelungen des deutschen Handelsgesetzbuches ermittelt) des Bieters in den letzten 3 abgeschlossenen Geschäftsjahren. Falls der Bieter noch keine 3 Jahre existiert, sind entsprechende Umsatzangaben für den Zeitraum des Bestehens anzugeben. Ein Formblatt ist in den Vergabeunterlagen enthalten. Bei Bietergemeinschaften sind die Nachweise von jedem Mitglied der Bietergemeinschaft abzugeben. Die NSB-GmbH behält sich vor, eine Wirtschaftsauskunft über den Bieter einzuholen. Kann ein Bieter aus einem stichhaltigen Grund einen geforderten Nachweis nicht beibringen, so kann er seine Leistungsfähigkeit durch Vorlage anderer, von der NSB-GmbH für geeignet erachteter Belege nachweisen."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "TL1. Angabe der jahresdurchschnittlich beschäftigten Arbeitskräfte entsprechend der Definition des § 267 HGB (Eigenerklärung; gegliedert nach Aufgabenfeldern/ Qualifikationen gemäß Formblatt der letzten 3 abgeschlossenen Geschäftsjahre - Aufschlüsselung Geschäftsführer/Inhaber, Projektleiter, IT-Experte, Softwareentwickler/Programmierer, IT-Consultant/IT-Berater). Bei Bietergemeinschaften ist die Eigenerklärung von jedem Mitglied der Bietergemeinschaft abzugeben. Ein Formblatt ist in den Angebotsunterlagen enthalten."
+  },
+  {
+   "label": "Selection criterion (technical and professional)",
+   "text": "TL2. Umfangreiche Erfahrungen bei der Erbringung von vergleichbaren Leistungen, belegt durch Referenzen aus den letzten maximal 5 Jahren (Eigenerklärungen; Stichtag: Datum der Veröffentlichung dieser Bekanntmachung). Vergleichbar sind Referenzen, die sich auf die Entwicklung eines Dashboards mit mindestens einem der Segmente Reputation, Bewertung oder Sichtbarkeit beziehen. Die drei Segmente müssen durch die eingereichten Referenzen insgesamt abgedeckt sein; sie müssen nicht innerhalb eines einzelnen Referenzauftrags nachgewiesen werden Die Referenzen sind gemäß Formblatt aus den Angebotsunterlagen mit den dort genannten Angaben einzureichen. Im Fall von Bietergemeinschaften können entsprechende Angaben für die Bietergemeinschaft insgesamt abgegeben werden. Die NSB-GmbH kann in Einzelfällen die Vorlage von Referenzbescheinigungen des Referenzauftraggebers verlangen. Mindestanforderung: Es sind mindestens zwei abgeschlossene Referenzaufträge mit einem Gesamtbudget von jeweils mindestens EUR 100.000,- brutto einzureichen, die mit dem Auftragsgegenstand vergleichbar sind."
+  },
+  {
+   "label": "Award criterion",
+   "text": "Preis: Gesamtpreis (netto) gemäß Preisblatt [weight 40.0]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Realisierungskonzept [weight 40.0]"
+  },
+  {
+   "label": "Award criterion",
+   "text": "Projektleitung: Qualifikation und Erfahrung der vorgesehenen Projektleitung (insb. anhand von persönlichen Referenzen; ggf. inkl. Präsentation) [weight 20.0]"
+  }
+ ]
+}
