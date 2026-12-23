@@ -1,0 +1,1677 @@
+{
+ "898050-2026": {
+  "summary": "Santiago de Compostela city council wants integral support, maintenance and improvement of its web portals and applications, at application and infrastructure level, for two years.",
+  "work": {
+   "status": "met",
+   "requirement": "Support, maintenance and improvement of the council's web portals and applications.",
+   "reason": "Maintenance and support of web applications is on the company's list; the infrastructure part is not mentioned in the profile.",
+   "quote": "soporte mantenimiento integral y mejora de los portales y aplicaciones web"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "Annual turnover is named as a criterion, with no level set.",
+   "reason": "The notice names turnover but sets no minimum.",
+   "quote": "Cifra anual de negocio",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice names no references criterion.",
+   "reason": "No references level is stated.",
+   "quote": ""
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "Quality-control certificates from official bodies, with no specific certificate or level named.",
+   "reason": "The notice names a type of certificate but no specific one or level.",
+   "quote": "Certificados de control de calidad expedidos por los institutos o servicios oficiales"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "894724-2026": {
+  "summary": "A Belgian social security agency wants a managed Splunk platform for 26 log sources with custom dashboards, 10-year log retention and monthly checks.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main thing bought is a managed Splunk platform for storing and searching logs.",
+   "reason": "Resale or support of other vendors' products such as Splunk is on the company's do-not-do list.",
+   "quote": "L’INASTI utilise une plateforme Splunk gérée, fournie sous forme de service"
+  },
+  "turnover": {
+   "status": "check",
+   "requirement": "Annual turnover of at least EUR 250,000 in at least one of the last three financial years.",
+   "reason": "The profile gives turnover by year in EUR; the comparison is left to the code.",
+   "quote": "Un chiffre d’affaires annuel d’au moins 250 000 EUR au cours de l’un des trois derniers exercices comptables.",
+   "amount": 250000,
+   "currency": "EUR",
+   "basis": "best_year",
+   "years": 3
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least two managed Splunk services in the last three years, each worth at least EUR 50,000 a year excluding VAT.",
+   "reason": "The profile lists no Splunk or managed platform service.",
+   "quote": "Au moins deux prestations de services managés basés sur Splunk"
+  },
+  "certificates": {
+   "status": "check",
+   "requirement": "A valid ISO/IEC 27001 certificate, or equivalent, covering the proposed service and its hosting.",
+   "reason": "The profile names ISO/IEC 27001 but not its scope or whether it covers hosting.",
+   "quote": "Certificat ISO/IEC 27001, ou équivalent, couvrant le service proposé ainsi que son hébergement."
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "The company must store and monitor security and privacy logs for 10 years, which overlaps with security operations it does not do.",
+    "quote": "journaux de confidentialité et de sécurité (logs)"
+   }
+  ]
+ },
+ "893088-2026": {
+  "summary": "Turku city wants a project management consultant for its planned central kitchen project, with an option to continue through construction, estimated at EUR 500,000 including options.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main thing bought is a project management consultant who leads a central kitchen project and acts as the city's project management resource.",
+   "reason": "Supplying staff to run a buyer's building project under its direction is on the company's do-not-do list and is not web or software work.",
+   "quote": "Kilpailutuksen kautta haetun projektinjohtokonsultin tehtävänä on johtaa uuden keskitetyn valmistuskeittiö -hankkeen valmistelua, suunnittelua ja toteutusta"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The reference minimums are set in a form in the tender annexes, not in this notice.",
+   "reason": "The notice points to an attached form.",
+   "quote": "Referenssien tiedot täytetään niille osoitetulle lomakkeelle, joka löytyy tarjouspyynnön liitteistä"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "The project manager must hold SKOL E or 01 qualification and RAP competence; the assistant needs SKOL 4 level.",
+   "reason": "The profile mentions no SKOL or RAP qualification; its PMP is a different certificate.",
+   "quote": "Projektijohtajalla tulee olla RAP-pätevyys."
+  },
+  "insurance": {
+   "status": "check",
+   "requirement": "Professional liability insurance with a sum insured of at least EUR 300,000.",
+   "reason": "The profile states EUR 1,000,000 of liability cover; the comparison is left to the code.",
+   "quote": "Tarjoajan ottaman ammatinharjoittajan vastuuvakuutuksen vakuutussumma on seuraava",
+   "amount": 300000,
+   "currency": "EUR",
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "A credit rating of at least satisfactory (A) from a credit reference agency, not older than three months, which the profile does not show.",
+    "quote": "luottokelpoisuusluokitus tulee olla vähintään tyydyttävä (A) tai vastaava"
+   }
+  ]
+ },
+ "879966-2026": {
+  "summary": "A Greek ministry wants technical support for its AI and data governance secretariat: capacity building, an action plan, project monitoring and a unified AI observatory.",
+  "work": {
+   "status": "check",
+   "requirement": "Technical support services for a government AI and data governance secretariat, including a unified AI observatory.",
+   "reason": "The profile covers dashboards and web applications but not policy or programme support, so the profile does not settle whether this is the main work.",
+   "quote": "η παροχή υπηρεσιών Τεχνικής Υποστήριξης για την Ειδική Γραμματεία Τεχνητής Νοημοσύνης και Διακυβέρνησης Δεδομένων"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice names an economic criterion but sets no turnover level.",
+   "reason": "The notice points to the full tender document, so no level is stated here.",
+   "quote": "Όπως αναλυτικά περιγράφεται στο πλήρες τεύχος της διακήρυξης",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice names a technical and professional criterion but sets no level.",
+   "reason": "The notice points to the full tender document, so no level is stated here.",
+   "quote": "Όπως αναλυτικά περιγράφεται στο πλήρες τεύχος της διακήρυξης"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice names a quality criterion but names no certificate or level.",
+   "reason": "The notice points to the full tender document.",
+   "quote": "Όπως αναλυτικά περιγράφεται στο πλήρες τεύχος της διακήρυξης"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice names no staff qualification level.",
+   "reason": "The notice points to the full tender document.",
+   "quote": "Όπως αναλυτικά περιγράφεται στο πλήρες τεύχος της διακήρυξης"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "893579-2026": {
+  "summary": "Common Codes wants up to three contractors for hands-on development support on Germany's EUDI Wallet ecosystem, for two years plus two one-year extensions.",
+  "work": {
+   "status": "not_met",
+   "requirement": "Specialists for hands-on development support on the EUDI Wallet, rather than delivery of a complete product.",
+   "reason": "The main work is specialist development support for the buyer, close to the staff provision the profile rules out.",
+   "quote": "framework agreement for hands-on development support"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover level.",
+   "reason": "The economic criterion asks only for a liability insurance declaration.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "One reference from a reference provider for a wallet, Member State or identity-wallet service since 1 November 2023, of at least 50 person-months, in production.",
+   "reason": "None of the profile's references is a wallet or identity project.",
+   "quote": "1 reference from reference provider (RP) for the performance of comparable services"
+  },
+  "certificates": {
+   "status": "met",
+   "requirement": "An ISO 27001 certificate, a SOC 2 Type 2 audit, or a comparable certificate.",
+   "reason": "The profile lists ISO/IEC 27001.",
+   "quote": "Self-declaration on ISO 27001 certificate or SOC 2 Type 2 report or comparable"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Specialists with proven practical experience in the roles described in Part B, with no level set here.",
+   "reason": "The notice points to Part B and sets no level.",
+   "quote": "The Client seeks specialists with proven, practical experience in the roles described in this Service Description"
+  },
+  "insurance": {
+   "status": "check",
+   "requirement": "Business liability insurance with at least EUR 1.0 million cover per damage, for financial loss.",
+   "reason": "The profile gives EUR 1,000,000 of liability cover but does not say it covers financial loss.",
+   "quote": "Minimum coverage: at least EUR1.0 million",
+   "amount": 1000000,
+   "currency": "EUR",
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "892166-2026": {
+  "summary": "Oslo theatre wants a cloud ticketing and CRM system, run by one supplier for five years with two options, judged mainly on quality and user-friendliness.",
+  "work": {
+   "status": "check",
+   "requirement": "Deliver and operate a cloud-based ticket sales and CRM system.",
+   "reason": "The buyer wants a ready-made cloud ticketing product, which the company would first have to build; the profile shows no such product.",
+   "quote": "a cloud-based system for ticket sales, as well as the collection, analysis and strategic use of customer data (CRM solution)"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice requires sufficient economic and financial standing, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "The economic operator must have sufficient economic and financial standing to perform the contract.",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "Experience from similar deliveries: a cloud ticketing system with numbered-seat sales for cultural or event businesses.",
+   "reason": "The profile lists no ticketing or numbered-seat sales delivery.",
+   "quote": "The economic operator must have experience from similar deliveries. Similar deliveries means delivery of a ticketing system as a cloud service to cultural or event businesses with the sale of numbered seats."
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no separate staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "898340-2026": {
+  "summary": "Norwegian museum wants a collection, media and publishing platform, with migration and general ICT operations for eight years, judged mainly on quality.",
+  "work": {
+   "status": "check",
+   "requirement": "Deliver a digital collection platform with services, and provide general IT operations.",
+   "reason": "The main purchase is a ready-made collection and media platform, which the company would first have to build; general ICT operations are outside its list.",
+   "quote": "for the delivery of a digital assembly platform with the accompanying services and for IT operational services"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover criterion.",
+   "reason": "Only registration is required.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice sets no reference criterion.",
+   "reason": "Only registration is required.",
+   "quote": ""
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "899458-2026": {
+  "summary": "The German consumer and food-safety agency wants maintenance of three database web applications; judged on lot 1 (TAR).",
+  "work": {
+   "status": "met",
+   "requirement": "Maintenance and care of a database-based web application (lot 1, TAR).",
+   "reason": "Maintenance of web applications is on the company's list.",
+   "quote": "Auftragsgegenstand ist die Wartung und Pflege der datenbankbasierten Webanwendung"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover level.",
+   "reason": "The economic criterion asks only for a liability declaration.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "met",
+   "requirement": "At least one comparable reference of maintenance or care of a database-based web application, from the last three years.",
+   "reason": "The profile's three-year maintenance of a ministry grants web application is comparable and recent.",
+   "quote": "Der Bieter reicht geeignete Referenzen (mindestens eine, maximal drei)"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice asks for no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "A declaration on staff qualification, with no level set.",
+   "reason": "The notice asks for a declaration only.",
+   "quote": "Eigenerklärung Personalqualfikation"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "A declaration on liability insurance, with no amount set.",
+   "reason": "The notice asks for a declaration only and sets no cover level.",
+   "quote": "Eigenerklärung Haftpflicht",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "898493-2026": {
+  "summary": "German seaside resort company wants a BI dashboard for tourism data, covering reputation, ratings, ad return and forecasts, in three lots over 36 months.",
+  "work": {
+   "status": "met",
+   "requirement": "Supply a business-intelligence dashboard that collects, analyses and visualises tourism data.",
+   "reason": "The company builds data dashboards and reporting.",
+   "quote": "Beschafft wird ein Business Intelligence Dashboard bzw. eine visuelle Übersichtsseite"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "A declaration of annual total turnover over three years is named, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Eigenerklärung über den jährlichen Gesamtumsatz",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least two completed dashboard references, each worth at least EUR 100,000 gross, covering reputation, ratings or visibility.",
+   "reason": "The profile has one dashboard over EUR 100,000, with no reputation, rating or visibility work; the hospital website is below the threshold.",
+   "quote": "Mindestanforderung: Es sind mindestens zwei abgeschlossene Referenzaufträge mit einem Gesamtbudget von jeweils mindestens EUR 100.000,- brutto einzureichen"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Average headcount by role is declared, with no level set.",
+   "reason": "No qualification minimum is set for named staff.",
+   "quote": "Angabe der jahresdurchschnittlich beschäftigten Arbeitskräfte"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "894821-2026": {
+  "summary": "The NRW state IT agency wants call-off maintenance, support and development of its Jitsi video conferencing environment, capped at EUR 3.6 million over four years.",
+  "work": {
+   "status": "check",
+   "requirement": "Call-off maintenance, support and development of an existing Jitsi video conferencing environment.",
+   "reason": "Maintenance of web applications is on the company's list, but the profile shows no video or communication platform work, so it does not settle it.",
+   "quote": "Wartung, Support sowie Weiterentwicklung einer bestehenden Jitsi-Umgebung"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover level.",
+   "reason": "The notice names no turnover criterion.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "Two references from the last three years of Jitsi or comparable open-source communication work, each with at least 2,000 concurrent users and three sites.",
+   "reason": "The profile's references are portals, dashboards and a CMS; none is a communication platform.",
+   "quote": "mindestens zwei Referenzprojekte nennen"
+  },
+  "certificates": {
+   "status": "met",
+   "requirement": "A valid ISO/IEC 27001 company certificate or an equivalent.",
+   "reason": "The profile lists ISO/IEC 27001.",
+   "quote": "Besitzt der Bieter eine gültige Unternehmenszertifizierung nach ISO/IEC 27001"
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "Two German-speaking staff, one with Jitsi or WebRTC experience, one with SIP experience, and one with Linux and container experience.",
+   "reason": "The profile names no Jitsi, WebRTC, SIP or container experience, so the required staff are not shown.",
+   "quote": "Mindestens einer der vorgesehenen Mitarbeiter muss praktische Erfahrung mit Jitsi Meet"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "896022-2026": {
+  "summary": "German health insurer wants a SaaS contract-management database, implemented, migrated and supported under a cloud contract of at least 48 months.",
+  "work": {
+   "status": "check",
+   "requirement": "Procure and introduce SaaS contract-management software.",
+   "reason": "The buyer wants a ready-made SaaS product, which the company would first have to build; its work is custom apps, not a bought product.",
+   "quote": "Beschaffung und Einführung einer Vertragsmanagement-Software (SaaS)"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover criterion.",
+   "reason": "No turnover minimum is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "Three comparable references within three years for a web-based contract-management or document-workflow system, including configuration, migration, training and support.",
+   "reason": "The profile lists none of this kind; its references are portals, a dashboard, a grants app and a hospital website.",
+   "quote": "drei Unternehmensreferenzen zu benennen, die mit dem Auftragsgegenstand vergleichbar sind"
+  },
+  "certificates": {
+   "status": "not_met",
+   "requirement": "A valid ISO 27001 certificate, and a valid C5 Type 2 attestation for the services and sites used.",
+   "reason": "The profile lists ISO/IEC 27001, but no C5 attestation, which it does not mention.",
+   "quote": "über ein gültiges C5-Testat Typ 2 verfügen"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "check",
+   "requirement": "Liability insurance with cover of at least EUR 1 million, including pure financial losses from data breaches.",
+   "reason": "The profile gives EUR 1,000,000 of liability cover but does not say whether it covers data-breach financial losses.",
+   "quote": "mit einer Deckungssumme von mindestens 1 Mio. EUR für Personen-, Sach- und reine Vermögensschäden",
+   "amount": 1000000,
+   "currency": "EUR",
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "890840-2026": {
+  "summary": "A North Rhine-Westphalia state office wants a shared software platform to collect, process and publish hydrological data from many providers, delivered within 30 months.",
+  "work": {
+   "status": "met",
+   "requirement": "The main thing bought is the development of a unified software platform for hydrological and meteorological data.",
+   "reason": "Custom software platforms, data handling and dashboards for public bodies are core company work.",
+   "quote": "Im Zentrum steht dabei die Entwicklung einer einheitlichen Plattform (Datendrehscheibe)"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice refers to a company questionnaire for economic standing, with no turnover level.",
+   "reason": "No turnover level is stated.",
+   "quote": "Firmenfragenkatalog",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "A reference for comparable services in the last three years, with no level set.",
+   "reason": "Comparability is named, but no value, count or level is given.",
+   "quote": "Referenz über nach Art und Umfang vergleichbaren Leistungen der letzten drei Jahre"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "893988-2026": {
+  "summary": "A Balearic government agency wants telematic procedures built on the sistra2 platform and set up on its case management systems, over 36 months, for about EUR 1.7 million.",
+  "work": {
+   "status": "met",
+   "requirement": "The main thing bought is developing telematic procedures on the sistra2 platform, and their setup on case management systems.",
+   "reason": "Building e-government web procedures for public bodies is core company work.",
+   "quote": "Servicio para el desarrollo de trámites telemáticos sobre la plataforma sistra2"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "Annual turnover is named as a criterion, with no level set.",
+   "reason": "No turnover level is stated.",
+   "quote": "Cifra anual de negocio",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "Past work is named as a criterion, with no level set.",
+   "reason": "No count, value or period is stated.",
+   "quote": "Trabajos realizados"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "895649-2026": {
+  "summary": "The Cabildo de Tenerife wants a SaaS appointment and citizen-service platform, with migration, integration, hosting, support and dashboards, for two years.",
+  "work": {
+   "status": "check",
+   "requirement": "Implementation, migration, integration, licensing, hosting and support of a ready-made SaaS appointment platform.",
+   "reason": "The profile lists custom web applications but no ready-made SaaS platform, so the profile does not settle whether this is its main work.",
+   "quote": "Servicio de Implantación, Migración, Integración, Licenciamiento, Alojamiento, Soporte y Evolución de una plataforma SaaS"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "Annual turnover is named as a criterion, with no level set.",
+   "reason": "The notice names turnover but sets no minimum.",
+   "quote": "Cifra anual de negocio",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "Past work is named as a criterion, with no level set.",
+   "reason": "The notice names past work but sets no minimum.",
+   "quote": "Trabajos realizados"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice asks for no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "Full software licences for a SaaS appointment platform must be supplied; the profile lists no such product and excludes reselling other vendors' licences.",
+    "quote": "Licenciamiento completo para las oficinas, puestos, usuarios, módulos, API, cuadros de mando y margen de crecimiento incluidos"
+   }
+  ]
+ },
+ "893095-2026": {
+  "summary": "Ebro river authority wants a four-month project to rebuild its irrigation and reservoir management software from a monolith into a web application, judged on team, price and work plan.",
+  "work": {
+   "status": "met",
+   "requirement": "Develop irrigation channel and reservoir management software and migrate a monolithic application to a web application.",
+   "reason": "Custom web application development and migration is part of the company's services.",
+   "quote": "Desarrollo de software para la gestión de canales de riego y embalses del Servicio 6º de Explotación y migración de la aplicación monolítica a aplicación web"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "Annual turnover is named as a criterion, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Cifra anual de negocio",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "Past works are named as a criterion, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Trabajos realizados"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff; staff experience appears only as an award criterion.",
+   "reason": "Award points alone are not a requirement.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "884226-2026": {
+  "summary": "Two Italian municipalities want an integrated SaaS suite of software for municipal offices, judged on the most economically advantageous offer.",
+  "work": {
+   "status": "check",
+   "requirement": "Deliver integrated management software, as SaaS, for municipal offices.",
+   "reason": "The buyer wants a ready-made municipal office suite, close to the ERP and accounting systems the company does not do, which it would first have to build.",
+   "quote": "Gestione integrata software in modalità SaaS"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "General, average and specific annual turnover are named, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Fatturato generale annuo",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "References on specific services are named, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Referenze su servizi specifici"
+  },
+  "certificates": {
+   "status": "not_met",
+   "requirement": "Independent certificates for environmental management systems or standards are required.",
+   "reason": "The company holds ISO 9001 and ISO/IEC 27001, but no environmental management certificate.",
+   "quote": "Certificati rilasciati da organi indipendenti riguardanti sistemi o standard di gestione ambientale"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Relevant education and professional titles are named, with no level set.",
+   "reason": "No minimum is set, so the profile cannot fail it.",
+   "quote": "Titoli di studio e professionali pertinenti"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "Professional indemnity insurance is named, with no level set.",
+   "reason": "No amount is set, so the profile cannot fail it.",
+   "quote": "Assicurazione professionale di indennizzo del rischio",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "891777-2026": {
+  "summary": "Autostrade per l'Italia wants its field-service applications moved from the Salesforce platform to Geocall-NextGen over 30 months, judged mainly on technical quality.",
+  "work": {
+   "status": "check",
+   "requirement": "Upgrade field-service applications from the Salesforce platform to the Geocall-NextGen platform.",
+   "reason": "The company builds custom web apps, but the buyer wants a specific ready-made platform that the company would first have to build or adopt.",
+   "quote": "UPGRADE DI APPLICATIVI IN AMBITO FIELD SERVICES DA PIATTAFORMA SALESFORCE A PIATTAFORMA GEOCALL-NEXTGEN"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "Economic and financial standing is set by reference to another document.",
+   "reason": "The notice sets no level and points to paragraph 7 of the tender rules.",
+   "quote": "Per il dettaglio si rimanda al paragrafo 7 del Disciplinare di Gara",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "Technical and professional ability is set by reference to another document.",
+   "reason": "The notice sets no level and points to paragraph 7 of the tender rules.",
+   "quote": "Per il dettaglio si rimanda al paragrafo 7 del Disciplinare di Gara"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement of its own.",
+   "reason": "Staff are covered only through the reference to another document.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "895630-2026": {
+  "summary": "Anderlecht commune wants to rent public-space management software for permits and occupations for six years, with five references of at least EUR 25,000 each from Belgian local government.",
+  "work": {
+   "status": "check",
+   "requirement": "Rent a computer system for managing public space: permits, occupations, fees and archives.",
+   "reason": "The buyer wants a ready-made rented software product, which the company would first have to build; the profile does not settle it.",
+   "quote": "la location d’un logiciel informatique de gestion de l’espace public"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice refers to the standard self-declaration on economic criteria, with no level set.",
+   "reason": "No turnover minimum is set.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "Five references, each at least EUR 25,000 excluding VAT, for public-space software in Belgian local administrations, in the last three years.",
+   "reason": "The profile lists four references in five years, and none for Belgian local government software.",
+   "quote": "5 références d’un montant minimum de 25.000 EUR HTVA par référence"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance; the tender guarantee is not insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "879015-2026": {
+  "summary": "A Belgian hospital centre wants dedicated software for patient transport, maintenance requests and bed management, for 96 months.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main thing bought is a dedicated software solution for hospital patient transport, maintenance and bed management.",
+   "reason": "Hospital systems are on the company's do-not-do list.",
+   "quote": "Solution logicielle dédiée à la gestion du brancardage, de l’entretien et des lits"
+  },
+  "turnover": {
+   "status": "check",
+   "requirement": "Annual general turnover in each of the last three years of at least 150% of the bidder's total annual offer amount, excluding VAT.",
+   "reason": "The threshold is a percentage of the offer value, which the notice does not give.",
+   "quote": "Chaque chiffre d’affaires annuel général du soumissionnaire au cours des trois dernières années ne pourra être inférieur au 150% du montant total annuel de l’offre du soumissionnaire HTVA.",
+   "amount": null,
+   "currency": null,
+   "basis": "each_year",
+   "years": 3
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least three similar references for hospitals, including one covering all three modules for a hospital of at least 400 beds.",
+   "reason": "The profile lists no hospital bed, transport or maintenance software reference.",
+   "quote": "Le soumissionnaire doit démontrer au minimum trois références similaires, réalisées pour des institutions hospitalières"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "883435-2026": {
+  "summary": "Danish road directorate wants GIS data of paved surfaces and lane markings on the national road network, produced from imagery, with yearly deliveries and options to 2030.",
+  "work": {
+   "status": "not_met",
+   "requirement": "Produce and deliver GIS data of paved surfaces and lane markings from imagery.",
+   "reason": "Producing geographic data from aerial and satellite imagery is a separate trade the company does not do; its data work is dashboards and reporting.",
+   "quote": "Levering af GIS-data for sorte og hvide flader på statsvejnettet"
+  },
+  "turnover": {
+   "status": "met",
+   "requirement": "Net turnover of at least 2,000,000 DKK excluding VAT in the latest year with closed accounts.",
+   "reason": "The profile gives 2025 turnover of EUR 2,100,000; the currency comparison is left to code.",
+   "quote": "Nettoomsætning for det seneste disponible regnskabsår med afsluttet årsregnskab skal være mindst 2.000.000 kr. ekskl. moms.",
+   "amount": 2000000,
+   "currency": "DKK",
+   "basis": "latest_year",
+   "years": 1
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least two references in the last three years for machine-based classification of geographic objects from imagery, delivered as GIS.",
+   "reason": "The profile lists web, dashboard and CMS references, none from imagery-based GIS work.",
+   "quote": "Tilbudsgiver skal have mindst 2 (to) referencer inden for de seneste 3 (tre) år regnet fra tilbudsfristen på maskinel/automatiseret udledning og klassifikation af geografiske objekter"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "878868-2026": {
+  "summary": "Region Syddanmark wants a new nutrition and catering system for hospital kitchens, integrated with its patient record, with maintenance and support over up to 8 years.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main thing bought is a nutrition and catering system for hospital kitchens, which the buyer wants as a ready-made product.",
+   "reason": "Hospital systems are on the company's do-not-do list.",
+   "quote": "Udbuddet vedrører indkøb af et nyt EFS til Ordregiver"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least one comparable reference in the last 3 years: delivery of a nutrition and catering system for kitchens, with migration and maintenance or support.",
+   "reason": "The profile lists no nutrition or catering system and no hospital kitchen reference.",
+   "quote": "Det er et minimumskrav, at Tilbudsgiver har relevant erfaring i form af mindst 1 sammenlignelig reference inden for de seneste 3 år"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "895301-2026": {
+  "summary": "The Croatian medicines agency wants a new bilingual responsive website with an advanced CMS, data exchange with its internal systems and 12 months of support.",
+  "work": {
+   "status": "met",
+   "requirement": "The main thing bought is a new bilingual responsive website and CMS, with data exchange services.",
+   "reason": "Custom websites, CMS and integrations for public bodies are core company work.",
+   "quote": "izrada novog, modernog, responzivnog i dvojezičnog (hrvatskog i engleskog) web rješenja"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice gives only an estimated value and no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice points to the procurement documents for its selection criteria.",
+   "reason": "No reference level is stated in this notice.",
+   "quote": "Detalji opisani u dokumentaciji o nabavi"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Named experts' experience is scored in the award, with no minimum set.",
+   "reason": "Experience is a scoring preference only.",
+   "quote": "Iskustvo stručnjaka - voditelj projekta"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "894007-2026": {
+  "summary": "The Croatian agriculture ministry wants basic maintenance and upgrades of Lysacan, its pet registry, for 24 months.",
+  "work": {
+   "status": "met",
+   "requirement": "Basic maintenance and upgrades of an existing central information system (the Lysacan pet registry).",
+   "reason": "Maintenance and support of existing applications, including ones built by others, is on the company's list.",
+   "quote": "pružanje usluga osnovnog održavanja i nadogradnje informacijskog sustava"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice names no turnover criterion.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice points to the tender documents for technical ability, with no level set.",
+   "reason": "The notice points to the tender documents.",
+   "quote": "Detalji opisani u dokumentaciji o nabavi"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice names no certificate and points to the tender documents.",
+   "reason": "No certificate level is stated here.",
+   "quote": "Detalji opisani u dokumentaciji o nabavi"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Staff qualifications are scored in the award only, not required.",
+   "reason": "Named-expert experience and Oracle or Java certificates only earn award points.",
+   "quote": "Iskustvo stručnjaka za razvoj baza podataka"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "894436-2026": {
+  "summary": "Croatian grid operator HOPS wants a central integration module linking its systems to EU balancing platforms, over 12 months.",
+  "work": {
+   "status": "check",
+   "requirement": "Build, implement and commission a central integration and orchestration module for EU balancing platforms.",
+   "reason": "Custom web applications are on the company's list, but grid balancing integration middleware is not shown in the profile, so it does not settle it.",
+   "quote": "Predmet nabave je izrada, implementacija, integracija i puštanje u rad Modula IV"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover level.",
+   "reason": "The notice names no turnover criterion.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice points to the tender documents for technical ability, with no level set.",
+   "reason": "No level is stated here.",
+   "quote": "Detalji opisani u dokumentaciji o nabavi"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice names no certificate and points to the tender documents.",
+   "reason": "No level is stated here.",
+   "quote": "Detalji opisani u dokumentaciji o nabavi"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Expert competence is scored in the award only.",
+   "reason": "Expert competence earns award points only, so it is not a requirement.",
+   "quote": "Dodatne kompetencije tehničkih stručnjaka"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "872288-2026": {
+  "summary": "Szeged university wants 24 months of support for its existing Modulo process framework, with maintenance, advice and 500 development hours, awarded on lowest price.",
+  "work": {
+   "status": "not_met",
+   "requirement": "Support and develop the existing Modulo framework and its modules.",
+   "reason": "Supporting another vendor's product is on the company's does-not-do list; its work is custom apps.",
+   "quote": "A MODULO alaprendszernek és kiegészítő moduljainak támogatása"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover criterion.",
+   "reason": "No turnover minimum is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "check",
+   "requirement": "Three years of references, worth at least HUF 10,000,000 net, for operating or developing process-support framework software.",
+   "reason": "The profile has no framework-software reference; its grants app maintenance is the nearest, and the profile does not settle whether it counts.",
+   "quote": "a közbeszerzés tárgya szerinti (folyamattámogatási keretrendszer szoftver üzemeltetése, fejlesztése) szolgáltatásait"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "874553-2026": {
+  "summary": "The Hungarian central bank wants 36 months of L3 infrastructure support for its Vanilla Kubernetes environments and Ubuntu servers, with optional architect days.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main thing bought is integrator support and system administration for Vanilla Kubernetes and Ubuntu infrastructure.",
+   "reason": "Infrastructure administration is outside the company's web application work.",
+   "quote": "Meglévő Vanilla Kubernetes alapú környezetek és az azokat futtató Ubuntu operációs rendszerek integrátori támogatásának"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "A reference from the last 3 years of at least 12 months supporting a Vanilla Kubernetes environment in a banking or regulated financial setting.",
+   "reason": "The profile lists no Kubernetes work and no banking or regulated financial reference.",
+   "quote": "banki környezetben vagy szabályozott pénzügyi intézményi környezetben legalább 12 hónapon keresztül Vanilla Kubernetes környezet támogatási szolgáltatást végzett"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "At least one named engineer with Ubuntu Server skills and CKA with CKS, or Golden Kubestronaut, or CKA with 2 years of live Vanilla Kubernetes experience, who can communicate in Hungarian.",
+   "reason": "The profile names no engineer and no Kubernetes or Ubuntu certification.",
+   "quote": "legalább 1 fő, a szerződésszerinti feladatok ellátásában aktívan közreműködő olyan szakembert"
+  },
+  "insurance": {
+   "status": "check",
+   "requirement": "Full third-party liability insurance from an insurer licensed in Hungary, at least HUF 35,000,000 per year and per claim.",
+   "reason": "The profile states EUR 1,000,000 of liability cover; the amount in HUF is left to the code to compare.",
+   "quote": "teljes körű felelősségbiztosítással kell rendelkeznie a szerződés teljes időtartamára vonatkozóan, éves szinten és káreseményenként legalább 35.000.000,- Ft",
+   "amount": 35000000,
+   "currency": "HUF",
+   "basis": "each_year",
+   "years": 1
+  },
+  "other": [
+   {
+    "condition": "The support must be delivered in Hungarian, which the company does not list among its working languages.",
+    "quote": "A támogatást magyar nyelven kell biztosítani."
+   }
+  ]
+ },
+ "894835-2026": {
+  "summary": "The Łódź regional government wants a SaaS system to run its youth scholarship applications, live within 30 days of signing, for 30 months.",
+  "work": {
+   "status": "check",
+   "requirement": "A ready-made SaaS system for processing scholarship applications, accessed over the internet.",
+   "reason": "The profile lists no ready-made SaaS product, so the company would have to have or build one; the profile does not settle it.",
+   "quote": "Przedmiotem zamówienia jest świadczenie na rzecz Zamawiającego Usługi SaaS"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover level.",
+   "reason": "The buyer waives stating this criterion.",
+   "quote": "Zamawiający odstępuje od precyzowania warunku udziału w postępowaniu w tym zakresie",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least two SaaS system provisions worth at least 450,000 PLN gross each, and three application-processing implementations with at least 200 applications per call, in the last five years.",
+   "reason": "None of the profile's references is described as SaaS, and none shows 200 applications per call.",
+   "quote": "co najmniej dwie usługi udostępnienia systemu w formule SaaS"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice asks for a declaration on ICT security requirements, with no certificate or level.",
+   "reason": "A declaration is not a certificate, and no level is set.",
+   "quote": "oświadczenie dotyczące spełniania wymogów w zakresie bezpieczeństwa ICT"
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "A project manager, an IT systems architect, a quality specialist, two deployment specialists and an IT analyst, each with named project experience.",
+   "reason": "The profile names no IT systems architect, and this notice requires one with two projects, one of them SaaS.",
+   "quote": "Architekt systemów IT (1 osoba)"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "894359-2026": {
+  "summary": "Polish regional government wants 24 months of technical support for up to eight websites, plus CMS changes, new sites and up to 200 developer hours, awarded mainly on price.",
+  "work": {
+   "status": "met",
+   "requirement": "Provide technical support for government websites, with CMS expansion and new websites.",
+   "reason": "Technical support, expansion and new builds of CMS websites are among the company's services.",
+   "quote": "Usługa asysty technicznej serwisów internetowych Urzędu Marszałkowskiego Województwa Śląskiego wraz z ich rozbudową i modyfikacją (w tym CMS) oraz utworzeniem nowych serwisów internetowych"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no economic criterion.",
+   "reason": "No turnover minimum is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "met",
+   "requirement": "One CMS website support service of at least PLN 40,000 gross over 12 months, and one CMS website expansion or new build of at least PLN 10,000 gross, all to WCAG 2.1.",
+   "reason": "The hospital website (CMS, WCAG 2.1 AA, built and supported for 24 months, EUR 95,000) covers both in one service; currency conversion is left to code.",
+   "quote": "co najmniej 1 usługę polegającą na świadczeniu asysty technicznej (wsparcia technicznego)* serwisów internetowych o wartości minimum 40.000,00 zł brutto przez okres minimum 12 miesięcy"
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "met",
+   "requirement": "One person with at least one year in CMS website support, and one with at least one year in CMS development.",
+   "reason": "The profile has three developers specialised in CMS work, and five with over five years' experience.",
+   "quote": "minimum 1 osobę odpowiedzialną za świadczenie usług, posiadającą minimum 1 rok doświadczenia"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance; the bid guarantee is not insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "896232-2026": {
+  "summary": "A Greek state information-society company wants technical support to plan, check and coordinate delivery of the main public cloud project.",
+  "work": {
+   "status": "check",
+   "requirement": "Technical support for planning, quality checks and coordination of a public cloud project, not building a web application.",
+   "reason": "The profile covers web applications and portals, not cloud services or programme support, so the profile does not settle it.",
+   "quote": "Υπηρεσίες Τεχνικής Υποστήριξης για το έργο"
+  },
+  "turnover": {
+   "status": "not_met",
+   "requirement": "Average annual turnover for 2023 to 2025 of at least 100% of the budget of the project under award.",
+   "reason": "The profile's turnover is below the notice's budget of EUR 2,903,225.81 in every year from 2023 to 2025.",
+   "quote": "κατ’ ελάχιστον ίσο με το 100% του προϋπολογισμού του υπό ανάθεση Έργου",
+   "amount": 2903225.81,
+   "currency": "EUR",
+   "basis": "average",
+   "years": 3
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "At least three cloud technical-support projects for Greek public bodies in 2023 to 2025, one of them at least half the main project's budget.",
+   "reason": "The profile's references are web portals, dashboards and a CMS, none of them cloud services or of the required size.",
+   "quote": "τουλάχιστον τρία (3) έργα παροχής υπηρεσιών τεχνικής υποστήριξης"
+  },
+  "certificates": {
+   "status": "not_met",
+   "requirement": "Valid ISO 9001, ISO 22301, ISO 27001, ISO 27701 and ISO 37001 certificates covering IT project management.",
+   "reason": "The profile lists only ISO 9001 and ISO/IEC 27001, so ISO 22301, ISO 27701 and ISO 37001 are missing.",
+   "quote": "Πιστοποίηση Συστήματος Διαχείρισης Επιχειρησιακής Συνέχειας ISO 22301:2019"
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "A project team with enough staff and skills, with no level set.",
+   "reason": "The notice asks for sufficient staff without naming a number or a qualification.",
+   "quote": "ομάδα έργου με στελέχη επαρκή σε πλήθος και δεξιότητες"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "897947-2026": {
+  "summary": "Bulgarian data-protection commission wants Netwrix Auditor licences renewed and supported for 250 units per product until October 2027, awarded on lowest price.",
+  "work": {
+   "status": "not_met",
+   "requirement": "Renew licences and support for Netwrix Auditor software products.",
+   "reason": "Reselling licences or support for another vendor's products is on the company's does-not-do list.",
+   "quote": "подновяване правото на ползване и поддръжка на софтуерни продукти NETWRIX AUDITOR"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no selection criteria.",
+   "reason": "No minimum is set.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice sets no reference criterion.",
+   "reason": "No minimum is set.",
+   "quote": ""
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no certificate.",
+   "reason": "No certificate is named.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no staff requirement.",
+   "reason": "No staff requirement is named.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice requires no insurance.",
+   "reason": "No insurance is named.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "Must hold authorisation from the software maker or its official representative in Bulgaria, which the profile does not show.",
+    "quote": "В случай че не е производител, участникът следва да е надлежно оторизиран от производителя на софтуера или от негов официален представител"
+   }
+  ]
+ },
+ "894216-2026": {
+  "summary": "A Bulgarian public agency wants out-of-warranty maintenance of its servers, storage, network appliances and PCs for 2027 to 2029.",
+  "work": {
+   "status": "not_met",
+   "requirement": "The main subject is maintenance of IT hardware devices.",
+   "reason": "The company does not sell hardware or do hardware maintenance; this is another trade.",
+   "quote": "Услуги по извънгаранционно поддържане на технически устройства"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice sets no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice sets no past-contract requirement.",
+   "reason": "No reference level is stated.",
+   "quote": ""
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "Named staff need vendor certifications (Cisco, IBM, Dell EMC), an ISC2 ISSEP certificate, and a project manager with 10 years of experience.",
+   "reason": "The profile shows one project manager with 9 years of experience and no vendor or ISC2 certificates.",
+   "quote": "Минимум 10-годишен опит в областта на информационните или комуникационните технологии"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "The company must hold manufacturer authorisation from Cisco, which its profile does not mention.",
+    "quote": "Участникът следва да е надлежно оторизиран от производителя Cisco"
+   },
+   {
+    "condition": "The company must have one or more service bases that cover the required service levels.",
+    "quote": "Участниците следва да разполагат с минимум 1 (една) или повече сервизни бази"
+   }
+  ]
+ },
+ "889829-2026": {
+  "summary": "The Romanian water authority wants its Hydra desktop and MobApp water-use applications extended into one integrated web GIS and Android system.",
+  "work": {
+   "status": "check",
+   "requirement": "Development, integration and commissioning of an extension to existing Hydra desktop and MobApp water-use applications, covering web GIS and Android.",
+   "reason": "The profile lists custom web applications and dashboards, but not desktop, native Android or GIS work, so the profile does not settle it.",
+   "quote": "Dezvoltare soft managementul folosinţelor - aplicațiile Hydra, MobApp"
+  },
+  "turnover": {
+   "status": "met",
+   "requirement": "Average annual turnover for 2023 to 2025 of at least 1,500,000 lei.",
+   "reason": "The profile's three-year average turnover is well above this level.",
+   "quote": "cel puțin egală cu 1,500,000.00 lei",
+   "amount": 1500000,
+   "currency": "RON",
+   "basis": "average",
+   "years": 3
+  },
+  "references": {
+   "status": "met",
+   "requirement": "Similar software development or implementation contracts worth at least 758,630 lei excluding VAT in the last three years.",
+   "reason": "The profile's portal, dashboard and CMS projects from the last three years add up well above this value, though none is GIS or mobile work.",
+   "quote": "în valoare cumulată de cel puțin 758.630,00 lei fără T.V.A."
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice asks for no quality, security or similar certificate.",
+   "reason": "No certificate is named in the selection criteria.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "Key-staff experience is scored only in the award, not required.",
+   "reason": "Key-staff experience earns award points only, so it is not a requirement.",
+   "quote": "Experiența specifică a experților-cheie"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no insurance requirement.",
+   "reason": "The notice mentions no insurance.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ },
+ "870113-2026": {
+  "summary": "A Slovak planning office wants a new information system for territorial planning documents, with map and publishing modules, 72 months of support and development days.",
+  "work": {
+   "status": "met",
+   "requirement": "The main thing bought is a custom information system for publishing territorial planning documents, with support and development services.",
+   "reason": "Custom information systems, portals and data publishing for public bodies are core company work.",
+   "quote": "vytvorenie, dodanie a implementácia Informačného systému sprístupňovania územnoplánovacej dokumentácie a podkladov"
+  },
+  "turnover": {
+   "status": "check",
+   "requirement": "Total turnover of at least EUR 4,000,000 over the last three financial years.",
+   "reason": "The profile gives turnover in EUR for 2023 to 2025; the comparison is left to the code.",
+   "quote": "celkový obrat uchádzača za posledné tri hospodárske roky (resp. za roky, za ktoré je dostupný) v súhrnnej výške najmenej 4 000 000 EUR",
+   "amount": 4000000,
+   "currency": "EUR",
+   "basis": "sum_of_years",
+   "years": 3
+  },
+  "references": {
+   "status": "not_met",
+   "requirement": "Similar services worth at least EUR 4,000,000 excluding VAT in the last three years, including four named references (planning data validation, web map, enterprise GIS, and GIS operations under SLA).",
+   "reason": "The profile's four references are portals, dashboards and maintenance, none of them GIS work.",
+   "quote": "v súhrnnej hodnote najmenej 4 000 000 EUR bez DPH"
+  },
+  "certificates": {
+   "status": "check",
+   "requirement": "Valid ISO 9001 and ISO/IEC 27001 certificates, or equivalent, with a scope covering software development or IT services.",
+   "reason": "The profile names both certificates but not their scope.",
+   "quote": "certifikátom systému manažérstva kvality podľa normy STN EN ISO 9001 alebo rovnocennej normy, ktorého rozsah zahŕňa vývoj softvéru alebo poskytovanie služieb informačných technológií"
+  },
+  "people": {
+   "status": "not_met",
+   "requirement": "Nine named key experts (project manager, GIS roles, lead tester, architect, application security and operations), each with at least five years of experience and certificates.",
+   "reason": "The profile has no GIS, security or operations roles and no matching certificates.",
+   "quote": "údajmi o odbornej praxi a odbornej kvalifikácii deviatich kľúčových expertov"
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": [
+   {
+    "condition": "A tender guarantee of EUR 50,000 must be lodged before the bid deadline.",
+    "quote": "Verejný obstarávateľ vyžaduje zábezpeku vo výške 50 000 EUR."
+   },
+   {
+    "condition": "An average current liquidity ratio of at least 1.0 over the last three years, which the profile does not show.",
+    "quote": "aritmetický priemer hodnôt ukazovateľa likvidity 3. stupňa (bežná likvidita)"
+   }
+  ]
+ },
+ "899409-2026": {
+  "summary": "The Stockholm health region wants a cloud system to route referrals securely between internal units and external care providers, continuing its current imaging service.",
+  "work": {
+   "status": "check",
+   "requirement": "The main thing bought is a cloud-based referral forwarding system for internal and external care providers.",
+   "reason": "A web SaaS is close to the company's work, but a clinical referral system may count as a hospital system it does not do; the profile does not settle it.",
+   "quote": "ett molnbaserat system för att tillgodose behovet av en lösning för en informationssäker och stabil vidareförmedling av remisser"
+  },
+  "turnover": {
+   "status": "not_stated",
+   "requirement": "The notice gives only an estimated value, with no turnover minimum.",
+   "reason": "No turnover level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "references": {
+   "status": "not_stated",
+   "requirement": "The notice sets no reference requirement.",
+   "reason": "No reference level is stated.",
+   "quote": ""
+  },
+  "certificates": {
+   "status": "not_stated",
+   "requirement": "The notice requires no quality or security certificate from the company.",
+   "reason": "None is stated.",
+   "quote": ""
+  },
+  "people": {
+   "status": "not_stated",
+   "requirement": "The notice sets no qualification for named staff.",
+   "reason": "No staff level is stated.",
+   "quote": ""
+  },
+  "insurance": {
+   "status": "not_stated",
+   "requirement": "The notice sets no liability insurance requirement.",
+   "reason": "No insurance level is stated.",
+   "quote": "",
+   "amount": null,
+   "currency": null,
+   "basis": "not_applicable",
+   "years": null
+  },
+  "other": []
+ }
+}

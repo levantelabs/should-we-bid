@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should We Bid?</title>
+<style>
+:root { --ink:#16202b; --soft:#5a6673; --line:#d9dee3; --desk:#eef1f3; --mark:#ffdf6b; --go:#0f6b45; --ask:#8a5a00; --no:#a5301c;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --serif:Georgia,"Times New Roman","Noto Serif",serif }
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--desk); font:15px/1.45 var(--sans) }
+header { background:#fff; border-bottom:1px solid var(--line); padding:14px 24px; display:flex; flex-wrap:wrap; gap:10px 32px; align-items:end }
+h1 { font-size:21px; margin:0; letter-spacing:-.01em } header p { margin:2px 0 0; color:var(--soft); max-width:64ch }
+.who { flex:1 1 380px } .figures { display:flex; gap:12px; flex-wrap:wrap }
+label { font-size:13px; color:var(--soft); display:grid; gap:3px }
+input { font:inherit; color:var(--ink); padding:7px 9px; border:1px solid #96a1ab; border-radius:5px; width:138px; background:#fff }
+button { font:inherit; color:inherit; cursor:pointer }
+:focus-visible { outline:3px solid #6fa8dc; outline-offset:1px }
+main { display:grid; grid-template-columns:minmax(290px,1fr) minmax(330px,1.15fr) minmax(330px,1.3fr); height:calc(100vh - var(--top,90px)) }
+main > * { overflow:auto; padding:18px 22px 40px; min-width:0 }
+.form { background:#fff; border:solid var(--line); border-width:0 1px }
+h2 { font-size:14px; margin:20px 0 8px; display:flex; gap:8px; align-items:baseline } h2:first-child { margin-top:0 } 
+.look { color:var(--go) } .ask { color:var(--ask) } .skip { color:var(--no) }
+.row { display:block; width:100%; text-align:left; background:#fff; border:1px solid var(--line); border-radius:6px; padding:9px 11px; margin:0 0 6px }
+.row:hover { border-color:#96a1ab } .row[aria-current=true] { border-color:var(--ink); box-shadow:0 0 0 1px var(--ink) }
+.row small { display:block; color:var(--soft); font-size:13px; margin-top:2px } .row.moved { animation:moved 1.8s }
+@keyframes moved { 0%,40% { background:var(--mark) } }
+.verdict { font-size:25px; font-weight:700; letter-spacing:-.02em; margin:0 } .sum { font-size:17px; margin:4px 0 4px } .meta { color:var(--soft); margin:0 0 16px; font-size:14px }
+.check { border-top:1px solid var(--line); padding:11px 0; display:grid; grid-template-columns:92px 1fr; gap:2px 12px }
+.check strong { font-weight:600 } .check em { font-style:normal; font-weight:600; font-size:13px; display:block } .check p { margin:0 } .check p + p { color:var(--soft) }
+.quote { display:block; text-align:left; margin-top:6px; border:0; padding:5px 8px; font:15px/1.45 var(--serif); background:#f4f1e4; border-radius:4px; overflow-wrap:anywhere }
+.quote:hover, .quote[aria-current=true] { background:var(--mark) }
+.muted { color:var(--soft) }
+.notice h3 { font:600 19px/1.3 var(--serif); margin:2px 0 4px } .notice > p { color:var(--soft); margin:0 0 14px; font-size:14px }
+dl { margin:0; font:15.5px/1.55 var(--serif) } dt { font:600 13px var(--sans); color:var(--soft); margin-top:13px } dd { margin:2px 0 0; overflow-wrap:anywhere }
+mark { background:var(--mark); color:inherit; padding:2px 0; box-decoration-break:clone; -webkit-box-decoration-break:clone }
+.new { display:flex; gap:6px; margin:0 0 16px } .new input { flex:1; width:0 } .new button { border:0; background:var(--ink); color:#fff; border-radius:5px; padding:0 14px } .new button:disabled { opacity:.5 }
+#tally { display:flex; gap:6px; margin:0 0 4px } #tally button { flex:1; border:1px solid var(--line); background:#fff; border-radius:6px; padding:6px 4px; font-size:13px }
+#tally b { display:block; font-size:22px; line-height:1.15 }
+#say { margin:-8px 0 14px; color:var(--no); font-size:14px } #say:empty { display:none } a { color:inherit } .back { display:none; margin:0 0 12px }
+.small { font-size:13px; color:var(--soft); margin-top:22px }
+@media (max-width:980px) { main { display:block; height:auto } main > * { overflow:visible; padding:18px 16px 28px } .form { border-width:1px 0 } header { padding:14px 16px }
+  .back { display:inline-block; background:none; border:1px solid var(--line); border-radius:5px; padding:6px 10px } .figures label { flex:1 1 130px } .figures input { width:100% } }
+@media (prefers-reduced-motion:reduce) { .row.moved { animation:none; background:var(--mark) } }
+</style>
+</head>
+<body>
+<header>
+  <div class="who"><h1>Should We Bid?</h1><p id="who"></p></div>
+  <div class="figures" id="figures">
+    <label>Turnover last year, €<input inputmode="numeric" name="turnover"></label>
+    <label>Largest contract, €<input inputmode="numeric" name="largest_contract"></label>
+    <label>Insurance, €<input inputmode="numeric" name="insurance"></label>
+  </div>
+</header>
+<main>
+  <nav aria-label="Tenders">
+    <form class="new"><input aria-label="TED link or notice number" placeholder="TED link or number" required minlength="6" maxlength="300"><button>Read</button></form>
+    <p id="say" role="status"></p>
+    <p id="tally"></p>
+    <div id="list"></div>
+    <p class="small">Notices © European Union, <a href="https://ted.europa.eu">TED</a>, contact details removed. Judged as of 23 December 2026. Exchange rates are round example figures.</p>
+  </nav>
+  <section class="form" id="form" aria-label="The decision"></section>
+  <section class="notice" id="notice" aria-label="The original notice"></section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n };
+const TITLES = { look: "Worth a look", ask: "Ask first", skip: "Skip" }, FIRST = "894359-2026", cache = {};
+const STATE = { met: ["Meets it", "look"], not_met: ["Does not meet it", "skip"], check: ["Ask first", "ask"], unproven: ["Quote not in the notice", "ask"], not_stated: ["No level set", "muted"] };
+const countries = new Intl.DisplayNames(["en"], { type: "region" }), ISO = { AUT:"AT",BEL:"BE",BGR:"BG",CYP:"CY",CZE:"CZ",DEU:"DE",DNK:"DK",ESP:"ES",EST:"EE",FIN:"FI",FRA:"FR",GRC:"GR",HRV:"HR",HUN:"HU",IRL:"IE",ISL:"IS",ITA:"IT",LTU:"LT",LUX:"LU",LVA:"LV",MLT:"MT",NLD:"NL",NOR:"NO",POL:"PL",PRT:"PT",ROU:"RO",SVK:"SK",SVN:"SI",SWE:"SE",CHE:"CH" };
+const land = c => ISO[c] ? countries.of(ISO[c]) : c;
+const day = iso => new Date(iso + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+let rows = [], current = FIRST, turn = 0;
+const get = async (url, body) => {
+  const r = await fetch(url, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }), data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "That did not work. Try again.");
+  return data;
+};
+const why = r => {
+  if (r.verdict === "look") {
+    const n = r.checks.filter(c => c.status === "met" && c.name !== "work").length;
+    return n ? `Meets ${n === 1 ? "the one requirement" : `all ${n} requirements`} it sets` : "Right work; requirements are in other documents";
+  }
+  const stop = r.facts.find(f => f.stops), hit = r.checks.find(c => c.status === "not_met"), ask = r.checks.find(c => ["check", "unproven"].includes(c.status));
+  const c = r.verdict === "skip" ? hit : ask;
+  return c ? c.sum || c.reason : (stop || r.facts.find(f => f.ask))?.text;
+};
+
+function list(before = {}) {
+  $("#tally").replaceChildren(...Object.keys(TITLES).map(v => {
+    const b = el("button", v); b.append(el("b", "", rows.filter(r => r.verdict === v).length), TITLES[v].toLowerCase());
+    b.onclick = () => document.querySelector("h2." + v).scrollIntoView(); return b }));
+  $("#list").replaceChildren(...Object.keys(TITLES).flatMap(v => {
+    const mine = rows.filter(r => r.verdict === v), head = el("h2", v);
+    head.append(TITLES[v]);
+    return [head, ...mine.map(r => {
+      const b = el("button", "row" + (before[r.id] && before[r.id] !== v ? " moved" : ""), r.summary);
+      b.append(el("small", "", `${r.language}, ${land(r.country)}. ${why(r)}`));
+      b.setAttribute("aria-current", r.id === current); b.onclick = () => { current = r.id; list(); open(r, true) };
+      return b;
+    })];
+  }));
+}
+
+async function original(r, place, jump) {
+  const mine = ++turn;
+  const n = cache[r.id] ||= await get("/api/notice/" + r.id);
+  if (mine !== turn) return;
+  const link = el("a", "", "Open it on TED"), top = el("p", "", `${r.language}, as published. `), dl = el("dl"), back = el("button", "back", "Back to the decision");
+  link.href = n.url; link.target = "_blank"; link.rel = "noopener"; top.append(link); back.onclick = () => $("#form").scrollIntoView();
+  n.items.forEach((x, i) => {
+    const dd = el("dd");
+    if (place && place[0] === i) dd.append(x.text.slice(0, place[1]), el("mark", "", x.text.slice(place[1], place[2])), x.text.slice(place[2])); else dd.append(x.text);
+    dl.append(el("dt", "", x.label), dd);
+  });
+  const box = $("#notice"); box.replaceChildren(back, el("h3", "", n.title), top, dl); box.scrollTop = 0;
+  const m = box.querySelector("mark");
+  if (innerWidth <= 980) { if (jump) (m || box).scrollIntoView({ block: m ? "center" : "start" }) }
+  else if (m) box.scrollTop = m.getBoundingClientRect().top - box.getBoundingClientRect().top - box.clientHeight * .3;
+}
+
+function open(r, jump) {
+  const box = $("#form"), days = r.deadline ? `. Bids close ${day(r.deadline)}` : "", back = el("button", "back", "Back to the list");
+  back.onclick = () => $("nav").scrollIntoView();
+  const worth = r.value ? `. Worth ${Math.round(r.value).toLocaleString("en-GB")} ${r.currency}` : "";
+  box.replaceChildren(back, el("p", "verdict " + r.verdict, TITLES[r.verdict]), el("p", "sum", r.summary), el("p", "meta", `${r.buyer}, ${land(r.country)}${worth}${days}`));
+  const quote = (text, place) => {
+    const q = el("button", "quote", text); q.title = "Show it in the notice"; q.lang = "";
+    q.onclick = () => { box.querySelectorAll(".quote").forEach(x => x.removeAttribute("aria-current")); q.setAttribute("aria-current", true); original(r, place, true) };
+    return q;
+  };
+  const add = (name, state, cls, lines, q, place) => {
+    const d = el("div", "check"), body = el("div"); d.append(el("strong", "", name), body); body.append(el("em", cls, state));
+    lines.filter(Boolean).forEach(t => body.append(el("p", "", t))); if (q && place) body.append(quote(q, place)); box.append(d);
+  };
+  r.facts.forEach(f => add(f.stops ? "Stops it" : "Note", f.stops ? "Rules it out" : f.ask ? "Ask first" : "Good to know", f.stops ? "skip" : f.ask ? "ask" : "muted", [f.text], f.quote, f.place));
+  const order = { not_met: 0, unproven: 1, check: 1, met: 2, not_stated: 3 };
+  [...r.checks].sort((a, b) => order[a.status] - order[b.status]).forEach(c =>
+    add(c.name[0].toUpperCase() + c.name.slice(1), ...STATE[c.status], c.status === "not_stated" ? [c.requirement] : [c.requirement, c.sum || c.reason], c.quote, c.place));
+  box.scrollTop = 0;
+  // Start with what decides it: the first problem, or the first requirement met beyond the work itself.
+  const quotes = [...box.querySelectorAll(".check:not(:has(.muted)) .quote")], first = (r.verdict === "look" && quotes[1]) || quotes[0] || box.querySelector(".quote");
+  if (innerWidth <= 980) { original(r, null, false); if (jump) box.scrollIntoView() }
+  else if (first) first.click(); else original(r, null, false);
+}
+
+const number = i => Number(i.value.replace(/[^\d]/g, ""));
+async function refresh(first) {
+  const before = Object.fromEntries(rows.map(r => [r.id, r.verdict])), old = rows.find(r => r.id === current);
+  rows = await get("/api/decide", Object.fromEntries([...$("#figures").querySelectorAll("input")].map(i => [i.name, number(i)])));
+  list(before);
+  const now = rows.find(r => r.id === current);
+  if (first || JSON.stringify(old) !== JSON.stringify(now)) open(now, false);
+}
+let timer;
+$("#figures").oninput = e => { const i = e.target; i.value = number(i).toLocaleString("en-GB"); clearTimeout(timer); timer = setTimeout(() => refresh().catch(x => $("#say").textContent = x.message), 200) };
+$(".new").onsubmit = async e => {
+  e.preventDefault(); const b = e.target.querySelector("button"), say = $("#say"); b.disabled = true; b.textContent = "Reading"; say.textContent = "";
+  try { const r = await get("/api/read", { notice: e.target.querySelector("input").value }); current = r.id; await refresh(true); $(".row[aria-current=true]")?.scrollIntoView({ block: "center" }) }
+  catch (x) { say.textContent = x.message } finally { b.disabled = false; b.textContent = "Read" }
+};
+const size = () => document.documentElement.style.setProperty("--top", $("header").offsetHeight + "px");
+addEventListener("resize", size);
+get("/api/start").then(s => {
+  const c = s.company, last = Object.keys(c.turnover_eur).sort().pop();
+  $("#who").textContent = `34 public tenders in 15 languages, read for ${c.name}, an invented company: ${c.people} people in ${c.country} who build and maintain web applications.`;
+  const v = { turnover: c.turnover_eur[last], largest_contract: c.largest_contract_eur, insurance: c.liability_insurance_eur };
+  $("#figures").querySelectorAll("input").forEach(i => i.value = v[i.name].toLocaleString("en-GB"));
+  size(); return refresh(true);
+}).catch(x => $("#say").textContent = x.message);
+</script>
+</body>
+</html>
